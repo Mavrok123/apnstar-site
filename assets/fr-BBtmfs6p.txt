@@ -1,0 +1,1665 @@
+1|Langue
+2|Accueil
+3|Astrologie
+4|Main
+5|Lignes de la main
+6|Numérologie
+7|Jeux
+8|Calendrier
+9|Profils
+10|Horoscope
+11|Compatibilité
+12|Bienvenue sur APNStar
+13|Parlez-nous de votre naissance une seule fois. Votre Kundli, votre horoscope, vos nombres et votre calendrier en sont tirés.
+14|Votre nom
+15|Date de naissance
+16|Heure de naissance
+17|Heure
+18|Min
+19|Minutes
+20|am ou pm
+21|12 am, c'est minuit. 12 pm, c'est midi.
+22|Je ne connais pas mon heure de naissance
+23|Lieu de naissance
+24|Tapez une ville
+25|Tapez votre ville ou village et choisissez dans la liste, pour avoir le bon district et le bon État.
+26|Se connecter
+27|Se déconnecter
+28|Voir d'abord
+29|J'ai un fichier de sauvegarde
+30|Gratuit. Vos informations sont gardées seulement sur cet appareil et ne sont envoyées nulle part. Il n'y a pas de mot de passe : toute personne qui utilise cet appareil peut les ouvrir.
+31|Bon retour parmi nous
+32|Qui utilise APNStar ?
+33|Une autre personne
+34|Vos informations
+35|Retour
+36|heure inconnue
+37|Veuillez saisir votre nom.
+38|Veuillez saisir votre date de naissance.
+39|Veuillez saisir une date de naissance entre le {1} et aujourd'hui.
+40|Veuillez saisir votre heure de naissance, ou cochez "Je ne connais pas mon heure de naissance".
+41|Veuillez choisir am ou pm pour l'heure.
+42|Veuillez choisir les minutes de l'heure.
+43|Veuillez choisir l'heure.
+44|Veuillez taper le lieu de naissance.
+45|Veuillez choisir le lieu de naissance parmi les noms sous la case.
+46|“{1}” est introuvable. Vérifiez l'orthographe, ou tapez la ville la plus proche.
+47|Chargement d'autres lieux…
+48|Introuvable. Vérifiez l'orthographe, ou tapez la ville la plus proche
+49|Votre thème de naissance
+50|Vos jour, mois et année
+51|Comparer deux personnes
+52|Jeux de séduction pour adultes, 21+
+53|Jour {1} de la Moon croissante
+54|Jour {1} de la Moon décroissante
+55|{1}, le jour lunaire de la pleine lune
+56|{1}, le jour lunaire de la nouvelle lune
+57|{1} en ce moment, jusqu'à {2}
+58|Ensuite : {1}
+59|Au lever du Sun, c'est {1} : les calendriers donnent donc ce nom à cette date.
+60|Étoile de la Moon
+61|Lever du Sun
+62|Coucher du Sun
+63|Mois hindou
+64|jusqu'à {1}
+65|Début du jour
+66|Lever de la Moon {1}
+67|La Moon se lève après minuit
+68|{1} en Inde du Nord
+69|Muhurat du jour
+70|Les bons moments pour commencer quelque chose de nouveau, là où vous êtes.
+71|Lieu
+72|Utiliser ma position
+73|Lever du Sun {1}, coucher {2}
+74|Bon moment pour commencer maintenant
+75|Attendez avant de commencer du nouveau
+76|Un moment ordinaire
+77|{1} dure jusqu'à {2}.
+78|Prochain bon moment :
+79|Bons moments de la journée
+80|Bons moments après le coucher du Sun
+81|Ne pas commencer de nouveau travail
+82|Comment ces heures sont choisies
+83|Bon pour tous les travaux
+84|Bon pour les cérémonies et les nouveaux départs
+85|Bon pour les études, apprendre un métier et gagner
+86|Bon pour la plupart des nouveaux travaux
+87|Bon pour partir en voyage
+88|On ne commence pas de nouveau travail
+89|Écarté par prudence ; les coutumes varient
+90|Mariages, pendaisons de crémaillère et nouveaux travaux attendent
+93|Maintenant
+94|Aujourd'hui
+95|Demain
+96|Jour
+97|Nuit
+98|Voir toutes les heures
+99|Voir tout le Panchang
+100|Votre journée
+101|Votre journée, {1}
+102|Connectez-vous avec vos données de naissance pour voir aujourd'hui selon votre propre thème.
+103|Gratuit. Gardé seulement sur cet appareil.
+104|La Moon est dans votre
+105|Votre étoile du jour est
+106|Vous êtes en période
+107|Votre nombre du jour est
+108|période {1}
+109|signe {1}
+110|Ce que cela veut dire
+111|À venir pour vous
+112|Modifier ou ajouter des personnes
+113|Mon calendrier
+114|Touchez un jour pour voir son Panchang.
+115|Voir vos jours de chance
+116|tout {1}
+117|Jours spéciaux
+118|Pleine lune
+119|Nouvelle lune
+120|Rappel quotidien
+121|Me le rappeler chaque jour
+122|Comment APNStar fait ce calcul
+123|APNStar montre le calendrier et les thèmes hindous traditionnels, calculés grâce à l'astronomie. Les prédictions de l'horoscope viennent d'un texte ancien et ne peuvent pas être prouvées. Elles ne remplacent pas un avis médical, juridique ou financier.
+124|Enregistrer
+125|Modifier
+126|Supprimer
+127|Annuler
+128|Fermer
+129|Ajouter une personne
+130|+ Ajouter une personne
+131|Personnes enregistrées sur cet appareil. Leurs informations ne sont envoyées nulle part.
+132|Personne n'est encore enregistré. Ajoutez-vous ou votre famille pour voir leurs thèmes.
+133|Sauvegarde
+134|Faire une sauvegarde
+135|Restaurer une sauvegarde
+136|Vous n'avez pas encore fait de sauvegarde sur ce téléphone.
+137|Crédits
+138|Chance
+139|Bon
+140|Mitigé
+141|Prudence
+142|Jours de chance
+143|Bons jours
+144|Jours mitigés
+145|Vos jours de chance
+146|Jours moins chanceux : prudence
+147|Rapports
+148|Prendre une photo
+149|Vos nombres
+150|Comparaison de Kundli
+151|Comparer
+152|Signe ascendant (Lagna)
+153|Signe de la Moon (Rashi)
+154|Étoile de naissance (Nakshatra)
+155|Votre horoscope
+156|Cette semaine
+157|Ce mois-ci
+158|Le mois prochain
+159|Tout
+161|Impossible de charger cette langue. Vérifiez votre connexion internet et réessayez.
+162|Inde
+163|Monde
+164|{1}, vos informations
+165|ou
+166|Quel jour
+167|n° {1}
+168|{1} et {2}
+169|{1} à {2}
+171|{1}, puis {2}
+170|{1} jusqu'à {2}
+172|{1} à partir de {2}
+173|à {1}
+174|à partir de {1}
+175|Jusqu'à {1}
+176|maintenant
+177|terminé
+178|favorisé
+179|évité
+180|ordinaire
+181|Les heures du jour
+182|{1} ou {2}
+183|Naissance
+184|domaine {1}
+185|domaine {1} :
+186|actuellement.
+187|de {1} jusqu'à {2}
+188|{1} à la naissance
+189|Quart {1}
+190|mariage
+191|carrière
+192|argent
+193|Âge {1}
+194|La Moon, éclairée à {1} %
+195|Lieux correspondants
+196|Mois précédent
+197|Personnes enregistrées
+198|Style du thème
+199|{1} en recul
+200|Lieu de naissance
+201|Ajouter “{1}” par sa position sur la carte
+202|Connectez-vous une fois à internet pour chercher dans tous les lieux
+203|Mai
+204|Choghadiya, {1} selon la tradition
+205|Aussi évité selon la tradition
+206|Le jour et la nuit sont chacun divisés en huit parties. Selon la tradition, certaines sont bonnes pour commencer des choses et d'autres sont évitées. C'est un système différent de Rahu Kaal, ils peuvent donc ne pas être d'accord sur la même heure. APNStar montre les deux sans les mélanger.
+207|Hora (heures des planètes)
+208|Le jour et la nuit sont chacun divisés en douze parties, chacune portant le nom d'une planète.
+209|Les heures de nuit après minuit tombent à la date suivante. Ce sont des coutumes, pas des prédictions.
+210|Selon la tradition, on ne commence pas de nouveau travail à ce moment
+211|Pas utilisé le mercredi
+212|Selon la tradition, un moment favorable vers midi
+213|{1} au lever du Sun{2}
+214|· change à {1}
+215|Jour lunaire (Tithi)
+216|, puis
+217|Étoile de la Moon (Nakshatra)
+218|Karana (demi-jour lunaire)
+219|Jour de la semaine (Vara)
+220|Phase de la Moon (Paksha)
+221|Moon croissante (Shukla paksha)
+222|Moon décroissante (Krishna paksha)
+223|{1} (compté de nouvelle lune à nouvelle lune){2}
+224|; {1} dans le compte nord-indien par pleine lune
+225|Année Vikram Samvat
+226|Lever / coucher de la Moon
+227|Signe du Sun
+228|Signe de la Moon
+229|Au lever du Sun
+230|Dans le calendrier hindou, un jour va d'un lever du Sun au suivant : les valeurs au lever donnent donc son nom au jour. Les heures sont celles de {1}.
+231|Purnima (jour lunaire de la pleine lune)
+232|Amavasya (jour lunaire de la nouvelle lune)
+233|{1} : entre en {2}
+234|{1} {2}. Touchez un jour pour voir son Panchang.
+235|Aucun ce mois-ci.
+236|Les positions du Sun, de la Moon et des planètes viennent des données de NASA JPL (DE441) pour les années 1800 à 2100. Elles sont dans l'appli : le calcul se fait sur votre téléphone et rien n'est envoyé.
+237|Zodiaque
+238|Le jour commence
+239|Lever et coucher de la Moon
+240|Le moment où le bord haut de la Moon apparaît ou disparaît, avec la réfraction standard. Certains Panchang prennent le centre de la Moon, ce qui donne environ 5 minutes d'écart
+241|Rahu Kaal, Yamaganda, Gulika
+242|Dates
+243|Les jours de fête et de jeûne peuvent suivre la coutume de la famille ou de la région. Vérifiez auprès de votre tradition familiale ou de votre temple.
+244|APNStar · Accueil
+245|APNStar · Horoscope
+246|APNStar · Calendrier
+247|APNStar · Comparaison de Kundli
+249|APNStar · Numérologie
+250|APNStar · Jeux
+251|APNStar · Jeu FLAMES
+252|APNStar · Lignes de la main
+253|APNStar · Profils
+254|APNStar · Se connecter
+255|APNStar · Fiche et plan
+256|APNStar · Gestion des connaissances
+269|Purnima, le jour lunaire de la pleine lune
+270|Amavasya, le jour lunaire de la nouvelle lune
+271|Ekadashi (11e jour lunaire)
+272|Le Sun entre dans un nouveau signe (Sankranti)
+273|Ce jour-là, le Sun ne se lève pas et ne se couche pas ici : ces heures ne peuvent pas être calculées.
+274|Il ne reste rien ce jour-là une fois les heures évitées retirées.
+275|Pour un voyage
+276|{1}, jusqu'à
+277|· Lever du Sun {1}, coucher {2}
+278|Cet appareil ne peut pas donner sa position. Tapez plutôt votre ville.
+279|Recherche de votre position…
+280|Aucune ville trouvée près de vous. Tapez plutôt votre ville.
+281|À environ {1} km de {2}. Les heures utilisent votre propre position.
+282|La position n'est pas autorisée pour cette page. Tapez plutôt votre ville.
+283|Votre position est introuvable. Tapez plutôt votre ville.
+284|Le jour (du lever au coucher du Sun) et la nuit sont chacun coupés en huit parties, appelées Choghadiya. Amrit, Shubh et Labh sont les bonnes. Abhijit, vers midi, est bonne aussi, sauf le mercredi.
+285|Nous en retirons Rahu Kaal, Yamaganda, Gulika, Bhadra et les parties appelées Vaar Vela, Kaal Vela et Kaal Ratri. Ce qui reste est montré comme bon. Certaines familles n'écartent pas tout cela et peuvent donc compter plus de bons moments.
+286|Tout part du lever et du coucher du Sun : les heures changent donc selon le lieu et la date.
+287|C'est une coutume, pas une promesse de réussite. Un mariage, une pendaison de crémaillère ou une autre grande cérémonie demande un muhurat plus complet ; demandez au prêtre de votre famille.
+288|Évènement
+289|Rappel
+290|Jour lunaire (tithi)
+291|le jour lunaire
+292|Nakshatra de la Moon
+293|l'étoile de la Moon
+294|Signe de la Moon
+295|le signe de la Moon
+296|Périodes en cours
+297|votre période
+298|Planètes lentes
+299|une planète lente a changé de signe
+300|Votre journée{1}
+301|Plus
+302|La journée de qui
+303|Ajoutez votre heure de naissance pour voir ceci.
+304|Passe dans votre signe {1} à {2}
+305|Étoile
+306|Période
+307|Nombre
+308|La place de la Moon, comptée à partir du signe où elle était à votre naissance (ce signe est votre n° 1).
+309|L'étoile (nakshatra) du jour comptée à partir de votre étoile de naissance, par tours de neuf. Chacune des neuf a un nom traditionnel. Cela s'appelle Tara bala.
+310|L'astrologie indienne divise la vie en périodes des planètes (dasha). Voici celle où vous êtes maintenant.
+311|Numérologie : votre jour et votre mois de naissance ajoutés à la date du jour, réduits à un seul chiffre.
+312|Pour ce qu'un texte ancien en attend, voir
+313|Calcul complet
+314|Planètes lentes depuis votre Moon
+315|La période se termine
+316|Changé depuis la veille
+317|Zodiaque sidéral (Lahiri), maisons par signe entier. Heures pour {1} ; changez le lieu sous Muhurat du jour.
+318|, en position {1} depuis votre Moon
+319|, en position {1} depuis votre signe ascendant
+320|; puis
+321|(approximatif : heure de naissance pas exacte)
+322|Rien d'important
+323|Aucun changement dans les 12 prochains mois.
+324|Dates calculées seulement. Elles ne sont pas dites bonnes ou mauvaises.
+325|Planète
+326|{1} entre en {2}
+327|· position {1} depuis votre Moon
+328|· jusqu'à {1}
+329|· approximatif
+330|Quoi
+331|Type
+332|Date
+333|Ajouter
+334|Heure (facultatif)
+335|Télécharger pour le calendrier de mon téléphone (.ics)
+336|Retirer
+337|Rien d'ajouté pour l'instant. Gardé seulement sur ce téléphone.
+338|C'est déjà dans votre calendrier.
+339|Notification
+340|Ce navigateur ne permet pas les notifications.
+342|Les notifications sont bloquées pour APNStar. Autorisez-les dans les réglages de votre navigateur ou de votre téléphone, puis réactivez ceci.
+343|Désactivé. APNStar n'envoie jamais rien sans que vous l'activiez.
+344|Activé. Votre téléphone choisit le moment exact de la vérification : le rappel arrive en général quelques heures après l'heure choisie, et jamais après 10 pm.
+345|Activé, mais cet appareil n'autorise pas les vérifications en arrière-plan : la notification du jour peut ne pas arriver toute seule. Un envoi fiable chaque jour sur tous les téléphones demande un petit serveur d'envoi, prévu plus tard.
+347|Recevez une fois par jour le jour lunaire, l'étoile de la Moon et l'heure du lever du Sun pour {1}. Pas besoin de compte.
+348|Essayer maintenant
+349|Cela ressemble à ceci : “Mardi · Shukla Ashtami. Moon dans Pushya. Lever du Sun 7:09 am.” Pas d'alertes, pas de prédictions, pas de publicités.
+350|votre ville
+351|Vers
+352|Dernière sauvegarde faite le {1}.
+353|Les personnes enregistrées et leurs calendriers sont seulement sur ce téléphone. Faites un fichier de sauvegarde pour ne pas les perdre, ou pour les passer sur un autre téléphone.
+354|Vous avez un fichier de sauvegarde d'avant, ou d'un autre téléphone ? Restaurez-le ici.
+355|Le fichier contient des données de naissance et n'est pas verrouillé : gardez-le dans un endroit privé. La restauration ajoute à ce qui est ici et ne supprime rien.
+356|Il n'y a encore rien à sauvegarder.
+357|Sauvegarde de {1} envoyée dans vos téléchargements. Gardez-la dans un endroit privé.
+358|Ce fichier est trop grand pour être une sauvegarde APNStar.
+359|Restauration faite : {1} et {2}.
+360|entrée de calendrier
+361|entrées de calendrier
+362|Toutes les personnes de cette sauvegarde sont déjà ici.
+364|Il n'y a pas assez de place sur ce téléphone pour restaurer la sauvegarde.
+365|Ce n'est pas un fichier de sauvegarde APNStar.
+366|Cette sauvegarde vient d'un APNStar plus récent. Mettez d'abord l'appli à jour.
+367|Il n'y a aucune personne utilisable dans cette sauvegarde.
+368|Le Sun entre en {1},
+369|Dates pour {1}. Touchez un jour pour voir son Panchang.
+370|Dates en liste
+371|Ekadashi est marqué le jour où le 11e jour lunaire est en cours au lever du Sun. S'il est en cours à deux levers, les deux jours sont marqués. Les dates de jeûne et de fête peuvent suivre la coutume de la famille ou de la région : vérifiez avec votre tradition. Les fêtes seront ajoutées après qu'un expert aura vérifié les règles.
+372|Retour à vos jours de chance
+373|Un jour de chance pour vous
+374|Bon pour les grands projets, un premier pas, une discussion importante.
+375|Un bon jour pour vous
+376|Bon pour le travail courant et les petits débuts.
+377|Un jour mitigé pour vous
+378|Certains signes sont pour vous, d'autres non. Choisissez une bonne heure dans le Muhurat.
+379|Un jour moins chanceux pour vous
+380|Terminez ce que vous avez commencé. Si possible, lancez les grandes choses un autre jour.
+381|Pour vous
+382|Contre vous
+383|Ni l'un ni l'autre
+384|moins bon
+385|entre les deux
+386|Jusqu'à {1} : {2}, {3}.
+387|À partir de {1} : {2}, {3}.
+388|La Moon est en {1}. Comptée à partir de votre étoile de naissance, c'est
+389|La Moon est en {1}, en position
+390|depuis votre Moon de naissance. Un texte ancien dit : {1}.
+391|La date, additionnée, donne
+392|, l'un de vos nombres.
+393|{1} est l'un de vos jours de la semaine.
+394|Pour {1} · {2} {3} {4}
+395|{1} en votre faveur
+396|rien pour ni contre
+397|Les trois sont d'accord
+398|Votre main ce mois-ci
+399|Les lignes ne changent pas d'un jour à l'autre : elles ne peuvent donc pas rendre une date chanceuse et une autre non. Elles peuvent vous donner une chose à travailler tout le mois.
+400|Lire ma main
+401|D'après votre main {1} : {2}.
+402|Une chose pour {1} : {2}
+403|Les lignes ne changent pas d'un jour à l'autre : elles ne comptent donc pas dans les marques.
+404|Connectez-vous avec vos données de naissance pour voir vos jours de chance, bons et de prudence pour chaque mois.
+405|Vos jours de chance et moins chanceux, d'après votre étoile de naissance, votre signe de la Moon et votre nombre de naissance. Touchez un jour pour voir pourquoi.
+406|Voir toute l'année
+407|{1}. Touchez un jour pour voir les raisons.
+408|Comment les jours sont marqués
+409|Étoile.
+410|L'étoile de la Moon ce jour-là est comptée à partir de votre étoile de naissance (Tara bala). Dans chaque tour de neuf, les 2e, 4e, 6e, 8e et 9e sont bonnes ; les 3e, 5e et 7e sont évitées.
+411|Moon.
+412|Le signe de la Moon est compté à partir du signe de la Moon à votre naissance (Chandra bala). Les 1er, 3e, 6e, 7e, 10e et 11e sont bons ; les 4e, 8e et 12e sont évités.
+413|Nombre.
+414|Les dates que Cheiro's Book of Numbers donne pour votre nombre de naissance. Il ne cite des dates à écarter que pour les nombres de naissance 4 et 8.
+415|L'étoile et la Moon peuvent changer pendant la journée. Celle qui dure le plus longtemps est utilisée, et les heures du changement s'affichent quand vous touchez le jour.
+416|Deux ou plus pour vous et aucun contre : chance. Un pour vous et aucun contre : bon. Plus contre que pour : prudence. Tout autre cas : mitigé. Ce calcul est la façon simple d'APNStar, pas une règle d'un livre ancien.
+417|Ce sont des coutumes, pas des faits sur votre avenir. Ne repoussez pas un médecin, un examen ou une chose urgente à cause d'une marque.
+418|Votre heure de naissance n'est pas assez précise pour être sûr de votre étoile de naissance ou de votre signe de la Moon : seul ce qui est certain est compté.
+419|jusqu'à {1}, {2}
+420|Votre propre horoscope
+421|12 signes de la Moon
+422|La place des planètes pour chaque signe de la Moon (Rashi).
+423|Les horoscopes indiens utilisent votre signe de la Moon, pas le signe solaire occidental. Vous ne connaissez pas le vôtre ?
+424|Trouvez-le avec vos données de naissance
+425|Dates et élément
+426|Élément
+427|Planète maîtresse
+428|Sun ici, zodiaque indien
+429|Mesuré par rapport aux étoiles. C'est ce qu'APNStar utilise.
+430|Sun ici, zodiaque occidental
+431|Mesuré à partir des saisons. Environ 24 jours plus tôt.
+432|Ces dates sont pour le Sun, en {1}. Votre signe de la Moon demande votre date de naissance complète, et parfois l'heure.
+433|Trouver votre signe de la Moon
+434|Pas cette année. Saturn n'est ni dans ce signe ni à côté.
+435|Toute l'année.
+436|, et
+437|Les autres planètes
+438|À {1}, passage dans votre {2} : {3}.
+439|Les planètes lentes
+440|Saturn dans ce signe, ou dans celui d'avant ou d'après. Trois signes sur douze y sont toujours.
+441|Sun, Mercury, Venus et Mars
+442|La Moon au fil de la semaine
+443|Les planètes du mois
+444|La Moon, jour après jour
+445|Comment lire ceci
+446|L'astrologie indienne divise la vie en 12 domaines, comptés à partir de votre signe de la Moon. En se déplaçant, chaque planète traverse ces domaines. Cette page montre dans quel domaine se trouve chaque planète, d'après les positions réelles.
+447|Pour ce qu'un texte ancien attend pour vous, voir
+448|votre propre horoscope
+449|La semaine prochaine
+450|Tous les signes
+451|{1} · pour ce signe de la Moon · heures pour {2}
+452|Cette personne est d'accord, ou je suis son parent ou responsable légal.
+453|Bon moment
+454|Allez doucement
+455|Calme
+456|Oui, exactement
+457|À 15 minutes près
+458|À une heure près
+459|Je ne connais pas l'heure
+460|Nom
+461|Date de naissance
+462|Connaissez-vous l'heure de naissance ?
+463|Lieu absent de la liste ?
+464|Utiliser le formulaire complet
+465|Que voulez-vous savoir d'abord ?
+467|Gratuit. Sans inscription. Gardé seulement sur cet appareil.
+468|Saisissez ses données de naissance.
+469|Parlez-nous d'abord de vous. Votre horoscope est fait à partir de votre propre thème de naissance.
+470|Heure de naissance
+471|Veuillez saisir un nom.
+472|Veuillez saisir la date de naissance.
+473|Veuillez saisir une date entre le {1} et le {2}.
+474|Veuillez saisir l'heure de naissance, ou choisissez "Je ne connais pas l'heure".
+475|Veuillez confirmer que cette personne est d'accord avant d'enregistrer ses données de naissance.
+476|Plus faible : {1}, freiné par une autre planète
+477|{1} (domaine{3} {2}){4}
+478|Possible, mais freiné par une autre planète : {1}
+479|Un bon moment pour : {1}.
+480|Mitigé pour : {1}.
+481|Allez doucement pour : {1}.
+482|Le texte ancien ne dit rien de spécial ici pour ce moment.
+483|{1} ne gouverne aucun domaine en propre. Le texte ancien attend : {2}.
+484|du côté plus difficile {1}
+485|Ce que cette longue période apporte dépend de votre signe ascendant, et il faut pour cela une heure de naissance plus exacte. Les petites périodes ci-dessous n'en ont pas besoin.
+486|{1} est bien placé dans votre thème. Le texte ancien attend :
+487|{1} est faiblement placé dans votre thème : le texte ancien attend donc un moment plus lent dans l'ensemble. Les petites périodes à l'intérieur peuvent quand même être bonnes.
+488|{1} est fort d'un côté et faible de l'autre : le texte ancien attend donc les deux aspects.
+489|Bon côté :
+490|Côté plus difficile :
+491|{1} gouverne chez vous (domaine{3} {2}) : {4}.
+492|période {1}, jusqu'à {2}
+493|Périodes de vie
+494|Le cycle de 120 ans des périodes est terminé pour cette date de naissance.
+495|Peu de changement. Une planète donne tous ses effets dans les petites périodes qui suivent.
+496|Un moment plus lent. Prudence pour : {1}.
+497|Vos périodes de vie
+498|Maintenant et ensuite
+500|{1} : il faut l'heure de naissance. Même une heure approximative aide. Demandez à votre famille, ou regardez votre acte de naissance.
+501|Ajouter l'heure de naissance
+502|D'où viennent ces prédictions
+503|Elles suivent
+504|, un livre ancien d'astrologie indienne écrit par Mantreswara. APNStar calcule où se trouve vraiment chaque planète, compte le domaine à partir de votre signe de la Moon et montre une version courte de ce qu'en dit le chapitre 26. Les périodes de vie suivent le chapitre 20.
+505|Un bon signe est freiné tant qu'une autre planète se trouve dans son domaine associé. Cela s'appelle Vedha. La Moon le fait aussi pendant environ deux jours à la fois ; ce n'est pas montré.
+506|"Bon moment", "Mitigé" et "Allez doucement" sont le court résumé qu'APNStar fait des lignes en dessous.
+507|Le livre parle aussi de la mort et de la maladie. APNStar laisse ces lignes de côté. Quand rien d'autre n'est dit, vous voyez "Un moment plus difficile".
+508|Aucun astrologue n'a encore vérifié cette page. D'autres livres et astrologues peuvent dire autre chose.
+509|C'est une croyance ancienne, pas un fait, et personne ne peut la prouver. Ne l'utilisez pas pour décider au sujet de la santé, de l'argent, de la loi ou du mariage.
+510|Pour une année entière, seules les planètes lentes sont utilisées : Jupiter, Saturn et Rahu.
+511|La Moon a changé de signe le jour de votre naissance : votre signe de la Moon n'est donc pas sûr.
+512|Ces prédictions
+513|signe de la Moon {1}
+514|signe ascendant {1}
+515|Changer les données de naissance
+516|Voir les planètes pour les 12 signes de la Moon
+517|Il n'y a pas assez de place sur cet appareil pour enregistrer ceci.
+518|Thème de la Moon
+519|Thème Rashi
+520|Style d'Inde du Sud
+521|Signe de la Moon {1} comme maison 1
+522|Thème de naissance. {1}. {2}. Tous les détails dans le tableau ci-dessous.
+523|{1} en maison {2}
+524|Du lever au coucher du Sun, divisé en 8 parties égales ; la partie dépend du jour de la semaine
+525|8e de 15 parties égales entre le lever et le coucher du Sun ; pas utilisé le mercredi
+526|8 parties égales le jour et 8 la nuit, dans l'ordre des jours de la semaine
+527|12 parties égales le jour et 12 la nuit, en commençant par le maître du jour de la semaine
+528|Lahiri (Chitrapaksha), définition de Swiss Ephemeris
+529|{1}, lu avec Astronomy Engine 2.x
+530|Lever du Sun local, bord supérieur du Sun, réfraction standard
+531|Amanta (de nouvelle lune à nouvelle lune) ; le nom purnimanta est aussi montré
+532|APNStar couvre les années {1}–{2} de notre ère. {3} est hors de cette plage.
+533|Tithi d'Ekadashi
+534|Adhika {1} commence
+535|vous-même et les nouveaux départs
+536|argent, famille et parole
+537|courage, frères et sœurs, petits voyages
+538|maison, mère et confort
+539|enfants, apprentissage et créativité
+540|travail quotidien et résolution des problèmes
+541|mariage et partenariats
+542|changements et choses cachées
+543|maîtres, croyances et longs voyages
+544|carrière et vie publique
+545|revenus, amis et espoirs
+546|repos, dépenses et lieux lointains
+547|Travail
+548|Argent
+549|Amour et mariage
+550|Famille et enfants
+551|Humeur et vie quotidienne
+552|Un moment plus difficile
+553|Dépenses en plus
+554|Fatigue, irritation et un voyage fatigant
+555|L'argent peut manquer, et quelqu'un peut vous induire en erreur
+556|Un nouveau poste
+557|Des rentrées d'argent
+558|Bonheur
+559|Petits obstacles au confort
+560|Un esprit agité et des moments gênants
+561|Les rivaux reculent
+562|Les soucis se dissipent
+563|Voyage fatigant et amour-propre blessé
+564|Mécontentement de personnes en position d'autorité
+565|Disputes et soucis
+566|Éloignement de la famille
+567|Moral en baisse
+568|Une grande tâche est accomplie
+569|Un nouveau poste et des honneurs
+570|L'argent peut manquer
+571|Disputes avec des amis
+572|Bonne fortune
+573|Réussite
+574|Souci
+575|Tristesse
+576|Soulagement
+577|Problèmes inattendus
+578|Un vœu se réalise
+579|Joie
+580|Dépenses
+581|Paroles dures et soucis
+582|Bonheur et nouvelles parures
+583|Un recul de situation
+584|Tristesse à cause de la famille
+585|Souci pour les enfants, ou dispute avec la famille
+586|Réussite, et les conflits prennent fin
+587|Malentendus avec votre partenaire
+588|Amour-propre blessé
+589|Amour-propre blessé et peu d'énergie
+590|Les efforts peuvent ne pas réussir
+591|Fatigue
+592|Rentrées d'argent, ou terres et biens
+593|Souci à propos de rivaux
+594|Disputes avec votre partenaire
+595|Disputes avec les enfants
+596|Malentendus
+597|Bonnes nouvelles au sujet des enfants
+598|Obstacles
+599|Bonheur de tous côtés
+600|Prospérité
+601|Peur d'être dans l'embarras
+602|Grosses dépenses
+603|Temps loin de la maison, et ressentiment envers les autres
+604|Les gens écoutent ce que vous dites
+605|Un foyer heureux
+606|Obstacles, ou perte de poste
+607|Éloignement des amis
+608|Faveur de personnes en position d'autorité
+609|De bons amis
+610|Ennuis à cause de rivaux
+611|Ennuis à cause de cousins
+612|Bonheur avec votre partenaire
+613|Voyage pour une raison heureuse
+614|Voyages fatigants et moral en baisse
+615|Plaisir de vivre
+616|Risque pour votre poste
+617|Risque pour les biens
+618|Souci pour les enfants
+619|Souci pour les biens
+620|Plaisirs de toutes sortes
+621|Plus de bonheur et plus d'amis
+622|Un contretemps
+623|Ennuis pour votre partenaire
+624|Une dispute
+625|Sécurité
+626|Un nouvel emploi ou poste
+627|Tensions avec votre partenaire
+628|Tensions avec la famille
+629|Moins d'argent
+630|Un esprit confus
+631|Tensions pour votre partenaire
+632|Voyage et soucis
+633|Beaucoup d'obstacles
+634|Perte de respect
+635|Honneur particulier
+636|Bonheur de toutes sortes
+637|Beaucoup d'efforts pour peu de résultats
+638|Souci pour votre famille
+639|Une perte
+640|Un gain
+641|une montée en grade et une vie heureuse en plein essor
+642|soucis, et un changement de travail ou de poste
+643|bonheur en famille, bonne table et argent gagné par la parole
+644|paroles imprudentes et grosses dépenses
+645|aide des frères et d'autres personnes, bonnes nouvelles et honneur
+646|mauvais conseils, rivaux cachés et amour-propre blessé
+647|une nouvelle maison, un terrain ou un véhicule, et une promotion
+648|soucis pour la maison, les terres et les amis
+649|joie venant des enfants et de la famille, respect et un rôle à responsabilités
+650|agitation, et mécontentement de personnes en position d'autorité
+651|victoire sur les rivaux, et prospérité
+652|reculs et critiques
+653|un mariage ou une fête dans la famille, et des voyages d'agrément
+654|distance avec votre partenaire, et errance
+655|dettes remboursées, disputes terminées et progrès dans la vie
+656|tristesse, critiques et soucis d'argent
+657|prospérité durable, bonheur en famille et bonnes actions
+658|soucis d'argent et inquiétude pour la famille
+659|réussite dans ce que vous commencez, un poste stable et du respect
+660|efforts qui donnent peu de résultats, et temps loin de la maison
+661|revenu régulier et foyer heureux
+662|nouvelles décevantes, et risque d'être induit en erreur
+663|dépenses pour de bonnes causes, et honneur
+664|argent qui file, et perte de respect
+700|À peu près (à 15 minutes près)
+701|Seulement approximativement (à une heure près)
+702|Votre thème de naissance à partir de la date, de l'heure et du lieu de votre naissance. Gardé seulement sur ce téléphone.
+703|J'ai un doute sur l'heure exacte
+704|La connaissez-vous bien ?
+705|Cette ville n'est pas encore dans la liste : indiquez où elle se trouve.
+706|Latitude
+707|Longitude
+708|Fuseau horaire
+709|Vous pouvez trouver la latitude et la longitude en cherchant le nom de la ville dans une appli de cartes.
+710|C'est le thème d'une autre personne
+711|Modifier les informations
+712|Faire un Kundli
+713|Créer le Kundli
+714|Veuillez saisir l'heure de naissance, ou cochez "J'ai un doute sur l'heure exacte" et choisissez "Je ne connais pas l'heure".
+715|La latitude doit être un nombre entre −66 et 66.
+716|La longitude doit être un nombre entre −180 et 180.
+717|Il faut votre heure de naissance
+718|Le signe qui se lève à l'est à la naissance change toutes les deux heures : on ne peut donc pas le trouver sans l'heure.
+719|Dépend de l'heure de naissance exacte. Vérifiez sur un acte de naissance pour en avoir le cœur net.
+720|pas sûr
+721|Le signe qui se levait à l'est à votre naissance.
+722|La place de la Moon. Les horoscopes indiens se lisent d'habitude à partir de ce signe.
+723|Le groupe d'étoiles où se trouvait la Moon, l'un des 27.
+724|Signe du Sun (zodiaque indien)
+725|L'astrologie indienne utilise le zodiaque des étoiles : ce signe est donc souvent différent de votre signe solaire occidental.
+726|Période actuelle (Dasha)
+727|L'astrologie indienne divise la vie en périodes planétaires. À l'intérieur : {1} jusqu'à {2}.
+728|Signe ascendant
+729|(en recul)
+730|Naissance : {1}, {2}, {3} ·
+731|Nord de l'Inde
+732|Sud de l'Inde
+733|{1} Su Sun, Mo Moon, Ma Mars, Me Mercury, Ju Jupiter, Ve Venus, Sa Saturn, Ra Rahu, Ke Ketu, As signe ascendant.
+734|Enregistrer le thème en image
+735|Voir la position de toutes les planètes
+736|Signe
+737|Degré
+738|Étoile, quart
+739|Case
+740|Comment c'est calculé
+741|{1} ; {2} à la naissance
+742|Maisons
+743|Rahu et Ketu
+744|Périodes
+745|Converti avec l'historique officiel des fuseaux horaires pour {1}, y compris l'heure de guerre de l'Inde en 1942–45.
+746|Vos périodes de vie, avec les âges, sont sous Rapports ci-dessous. Pour aujourd'hui et ce mois, voir
+747|Thème de naissance
+748|Sans heure de naissance, le signe de la Moon est montré en case 1.
+749|Le losange du haut est la case 1 (votre signe ascendant). Les nombres montrent les signes : 1 = Aries … 12 = Pisces.
+750|La case marquée est votre signe ascendant.
+751|? = peut être différent, car l'heure de naissance n'est pas exacte.
+752|Supprimer de ce téléphone les informations et le calendrier de {1} ? Cette action est définitive.
+753|Les personnes enregistrées et les sauvegardes sont dans
+754|Image enregistrée dans vos téléchargements.
+755|L'image n'a pas pu être créée dans ce navigateur.
+756|Mariée
+757|Marié
+758|L'élément des deux signes de la Moon. Une ancienne façon de grouper les signes, pas la caste d'une personne
+759|Le type des deux signes de la Moon
+760|Le compte d'une étoile de naissance à l'autre, dans les deux sens
+761|Le symbole animal de chaque étoile de naissance
+762|Si les planètes maîtresses des signes de la Moon sont amies
+763|Les trois groupes d'étoiles de naissance. Les noms ne sont que des étiquettes
+764|La distance entre les deux signes de la Moon
+765|Les trois groupes d'étoiles de naissance appelés Adi, Madhya et Antya
+766|Heure inconnue
+767|Personne
+768|Une autre personne…
+769|Comparez deux personnes avec le score traditionnel sur 36 points.
+770|Ajoutez d'abord la personne sur la page Kundli,
+771|puis revenez. Les informations saisies ici ne sont ni enregistrées ni envoyées.
+772|Pas encore de partenaire ?
+773|Votre Kundli
+774|indique les Rashi et les étoiles qui conviennent : ouvrez Rapports, puis Mariage.
+775|Veuillez choisir : {1}.
+776|Veuillez saisir la date de naissance ({1}).
+777|Veuillez saisir l'heure de naissance ({1}), ou cochez "Heure inconnue".
+778|Même groupe, appelé Nadi Dosha.
+779|Appelé Bhakoot Dosha.{1}
+780|Certaines traditions l'annulent ici, car les planètes maîtresses sont les mêmes ou amies. Ce n'est pas appliqué.
+781|Pas sûr
+782|Mariée : {1} · Marié : {2}
+783|Oui, compté depuis {1}
+784|· une partie demande une heure de naissance plus exacte
+785|Exactement les 18 habituels
+786|Atteint les 18 habituels
+787|Sous les 18 habituels
+788|Peut être d'un côté ou de l'autre de 18
+789|Comparer d'autres personnes
+790|sur {1} étoiles
+791|ce que beaucoup de familles recherchent
+792|la moyenne, sur toutes les positions de la Moon
+793|des couples atteignent 18
+794|Les huit parties
+795|Cela ne fait pas partie des 36 points. C'est très courant, et les traditions diffèrent sur la façon de compter.
+796|Ce score s'appelle Ashtakoot. Il utilise seulement la Moon de chaque naissance : son signe et son étoile. Sept parties suivent les mêmes points que Drik Panchang.
+797|Pour Yoni, les tableaux imprimés diffèrent. APNStar utilise le plus répandu : cette partie peut donc différer de 1 ou 2 points sur d'autres sites.
+798|Beaucoup de traditions ont des exceptions qui annulent un zéro en Nadi ou Bhakoot. Elles diffèrent d'une famille à l'autre : aucune n'est appliquée ici. Demandez au prêtre ou à l'astrologue de votre famille lesquelles vous suivez.
+799|C'est une tradition, pas une prédiction. Un score ne peut pas dire comment deux personnes se traiteront. La tradition lie Nadi à la santé et aux enfants, mais ce n'est pas un avis médical ; pour cela, demandez à un médecin.
+800|Les étoiles brillantes sont sûres. Les étoiles pâles dépendent de l'heure de naissance exacte.
+801|Chaque étoile brillante vaut un point.
+802|Veuillez choisir deux personnes différentes.
+803|distance avec les aînés, et perte de personnes qui vous ont aidé
+804|malentendus et sorties d'argent
+805|disputes dans la famille et sorties d'argent
+806|distance avec les aînés
+807|soucis, et tristesse à cause de la famille
+808|pertes, paroles fausses et temps loin de la maison
+809|malentendus avec des amis, et mécontentement de personnes en position d'autorité
+810|rivaux, paroles fausses, sorties d'argent et temps loin de la maison
+811|ce que vous gagnez peut ne pas durer après la fin de cette période
+812|Prenez la responsabilité d'une chose et menez-la à bien.
+813|Gardez des manières polies avec vos chefs et vos aînés, même en cas de désaccord.
+814|Gardez des horaires réguliers pour le sommeil, les repas et le repos.
+815|Parlez tôt d'un malentendu, avant qu'il grandisse.
+816|Mettez votre énergie dans le travail, le sport ou quelque chose que vous construisez.
+817|Quand vous êtes en colère, attendez un jour avant de répondre.
+818|Apprenez une nouvelle compétence et pratiquez-la chaque semaine.
+819|Lisez et vérifiez tout avant de signer ou d'envoyer.
+820|Apprenez auprès d'un maître ou d'une personne plus expérimentée.
+821|Prenez du temps pour les aînés et partagez ce que vous savez.
+822|Profitez des bonnes choses, mais fixez une limite à vos dépenses.
+823|Donnez du temps à ceux que vous aimez, pas seulement des cadeaux.
+824|Avancez pas à pas. Un travail régulier compte plus que la vitesse.
+825|Tenez vos promesses et gardez des traces écrites.
+826|Vérifiez deux fois les faits avant de croire une grande promesse.
+827|Évitez les raccourcis et gardez vos vieux amis près de vous.
+828|Finissez l'ancien travail avant de commencer autre chose.
+829|Ne répondez pas aux ragots. Laissez votre travail parler.
+830|Commencez la chose que vous remettez à plus tard.
+831|Fixez un objectif clair et écrivez-le.
+832|Faites les grands changements lentement, un à la fois.
+833|Demandez à une personne de confiance avant de changer de travail.
+834|Mettez de côté une somme fixe chaque mois.
+835|Dites à voix haute des mots gentils à votre famille.
+836|Faites un budget simple et suivez-le.
+837|Quand quelque chose vous contrarie, réfléchissez avant de parler.
+838|Appelez vos frères, sœurs ou cousins et faites quelque chose ensemble.
+839|Essayez quelque chose qui demande un peu de courage.
+840|Demandez un deuxième avis avant de suivre un conseil.
+841|Gardez vos projets pour vous jusqu'à ce qu'ils soient prêts.
+842|Réparez ou améliorez quelque chose à la maison.
+843|Passez plus de temps avec votre mère ou les aînés à la maison.
+844|Lisez avec soin les papiers de maison et de terrain avant de décider.
+845|Gardez une soirée par semaine pour la famille.
+846|Apprenez ou créez quelque chose de nouveau.
+847|Donnez à vos enfants du temps et toute votre attention.
+848|Restez calme avec les enfants, et écoutez d'abord.
+849|Terminez un cours ou un projet avant d'en commencer un autre.
+850|Réglez les petites tâches avant qu'elles deviennent grosses.
+851|Réglez un ancien désaccord.
+852|Découpez un gros problème en petites tâches quotidiennes.
+853|Ne prenez pas les critiques à cœur. Gardez ce qui est utile et avancez.
+854|Demandez de l'aide tôt au travail.
+855|Prenez du temps pour votre partenaire, ou rencontrez de nouvelles personnes.
+856|Décidez des projets ensemble et mettez-les par écrit s'il y a de l'argent en jeu.
+857|Parlez franchement avec votre partenaire chaque semaine.
+858|Ne décidez rien d'important sur une relation quand vous êtes en colère.
+859|Remboursez ce que vous devez.
+860|Mettez fin à une vieille dispute.
+861|Gardez un peu d'argent pour les imprévus.
+862|Évitez si possible les nouveaux prêts et les projets risqués.
+863|Confiez ce qui vous inquiète à une personne de confiance.
+864|Préparez un voyage, ou étudiez un sujet qui vous tient à cœur.
+865|Remerciez un maître et aidez quelqu'un.
+866|Prévoyez l'argent avant un long voyage.
+867|Écoutez les aînés, puis décidez par vous-même.
+868|Demandez le rôle que vous voulez, ou postulez à un nouveau.
+869|Montrez votre travail à des personnes qui peuvent aider.
+870|Faites bien votre travail actuel avant de changer d'emploi.
+871|Gardez du temps pour la maison, même quand le travail est chargé.
+872|Rencontrez des personnes de votre métier et gardez le contact.
+873|Mettez de côté une partie d'un nouveau revenu.
+874|Méfiez-vous des offres trop belles.
+875|Ne comptez pas sur de l'argent avant de l'avoir reçu.
+876|Reposez-vous bien, et donnez du temps ou de l'argent à une cause qui vous plaît.
+877|Préparez un voyage que vous avez envie de faire.
+878|Notez vos dépenses pendant un mois.
+879|Gardez un moment de calme pour vous et couchez-vous à l'heure.
+880|Comparez les prix et les règles avant de voyager loin.
+881|Pour un enfant : gardez un rythme régulier, avec du jeu, des histoires et du repos.
+882|Félicitez les efforts et écoutez quand l'enfant est contrarié.
+883|Sidéral, ayanamsa Lahiri (Chitrapaksha)
+884|Signe entier (le signe ascendant est la maison 1)
+885|Nœud lunaire moyen ; Ketu est à 180° de Rahu
+886|Vimshottari, cycle de 120 ans, à partir de la Moon à la naissance ; une année est le retour du Sun à la même étoile (365.2564 jours)
+887|Géocentrique, apparent ; {1}, lu avec Astronomy Engine 2.x
+891|Exacte (d'après un document)
+892|Inconnue
+893|Cheval
+894|Éléphant
+895|Mouton
+896|Serpent
+897|Chien
+898|Chat
+899|Rat
+900|Vache
+901|Buffle
+902|Tigre
+903|Cerf
+904|Singe
+905|Mangouste
+906|Lion
+907|Période {1}, début de la sous-période {2}
+908|Vimshottari dasha
+909|{1} entre dans un nouveau signe
+910|Transit (gochara) d'une planète lente
+911|réussite par un travail courageux, renommée et sens du devoir
+912|disputes, soucis et mécontentement de personnes en position d'autorité
+913|un esprit calme, réussite au travail, bonne table et foyer heureux
+914|argent venant de la terre, des efforts et de personnes en position d'autorité
+915|de bons amis, le savoir, de belles paroles et une position respectée
+916|bonnes actions, respect, enfants, amis et vœux qui se réalisent
+917|confort, véhicules, bijoux, savoir, voyages et argent venant du commerce
+918|argent gagné avec peine, et aide de personnes qui travaillent pour vous
+919|richesse, honneur, vœux qui se réalisent et bonheur à la maison
+920|frictions avec des personnes en position d'autorité, paroles fausses et projets qui n'aboutissent pas
+921|Feu
+922|Terre
+923|Air
+924|Eau
+925|le signe ascendant
+926|la Moon
+927|Il faut une heure de naissance plus exacte. La Moon a changé de signe ou d'étoile pendant le temps que vous avez indiqué : la réponse pourrait être fausse.
+928|De la naissance à {1} ans
+929|De la naissance à moins de 1 an
+930|De {1} à {2} ans
+932|Les âges et les dates demandent une heure de naissance plus exacte. La Moon va vite : sans cela, ils pourraient être faux de plusieurs mois ou années.
+933|{1}Pour cette naissance, une minute d'écart sur l'heure de naissance déplace chaque date d'environ {2}. D'autres applis peuvent différer de quelques jours, car certaines font commencer le zodiaque à un point un peu différent.
+934|Votre heure de naissance n'est pas exacte : ces dates peuvent bouger d'environ {1} dans un sens ou dans l'autre.
+935|Âge
+936|Ce que le livre attendait
+937|À quoi s'attendre
+938|Difficultés
+939|Difficultés possibles pour vous
+940|Ce que vous pouvez faire
+941|La longue période {1} autour :
+942|Peu de changement. Le livre dit qu'une planète donne peu dans sa propre petite période.
+943|Le livre attend des progrès lents avec {1}.
+944|Le livre ne cite aucune difficulté pour ce court moment.
+945|Le livre attend un moment plus lent dans l'ensemble, mais les petites périodes à l'intérieur peuvent quand même être bonnes.
+946|Le livre ne cite aucune difficulté particulière pour cette période.
+947|Meilleurs moments, par âge : {1}.
+948|Moments plus lents, par âge : {1}.
+949|{1} se trouve dans votre domaine {2} : {3}.
+950|bien placé
+951|fort d'un côté et faible de l'autre
+952|faiblement placé
+953|{1} gouverne chez vous (domaine{3} {2}) : {4}. {5} Dans votre thème : {6}.
+954|{1} ne gouverne aucun domaine en propre. {2}
+955|Votre signe ascendant n'est pas sûr : seul le sens général de cette planète est montré.
+956|Vous avez {1} ans. Période {2}, jusqu'à {3} ans.
+957|En ce moment, jusqu'à {1} : {2}
+958|Toute votre vie
+959|Touchez un âge pour en voir plus.
+960|Ensuite, à partir de {1} : {2}
+961|Période {1} · {2}
+962|À l'intérieur de cette période
+963|"À quoi s'attendre" et "Difficultés" viennent d'un livre ancien. "Ce que vous pouvez faire" n'en vient pas : c'est du simple bon sens, écrit pour APNStar. Si quelque chose vous inquiète, parlez à une personne de confiance.
+964|D'où cela vient
+965|Les dates sont calculées à partir de la Moon à la naissance (Vimshottari Dasha, un cycle de 120 ans). Les sens sont une version courte de
+966|, un livre ancien de Mantreswara : chapitres 19 et 20.
+967|Le livre parle aussi de la mort et de la maladie. APNStar laisse ces lignes de côté. "Bon moment", "Mitigé" et "Allez doucement" sont le court résumé d'APNStar. Aucun astrologue n'a encore vérifié cette page.
+968|Période {1}, sous-période {2}
+969|· {1} gouverne ce domaine
+970|Le livre ancien ne donne aucun moment particulier pour cela entre 18 et 75 ans.
+971|gouverne le domaine du mariage
+972|est dans le domaine du mariage
+973|regarde le domaine du mariage
+974|À quel âge
+975|Il faut une heure de naissance plus exacte, car cela dépend du signe ascendant.
+976|Le livre ancien lie le mariage aux périodes de ces planètes : {1}.
+977|Les âges de 18 à 50 ans sont montrés. Ce sont les moments où le livre dit qu'un mariage peut arriver. Cela ne veut pas dire qu'il aura lieu, ni que les autres moments sont mauvais.
+978|· les deux planètes sont liées, le cas le plus fort
+979|L'un ou l'autre
+980|Une mariée
+981|Un marié
+982|Aucun signe ne convient à coup sûr. Une heure de naissance plus exacte aide ici.
+983|Aussi dans le livre ancien
+984|Le partenaire qui vous convient
+985|{1} Voici les signes du zodiaque indien (Rashi, le signe de la Moon) du partenaire, les meilleurs en premier, avec leurs étoiles de naissance (Nakshatra) et les points sur 36.
+986|Ce que dit le livre ancien
+987|Comment cela est calculé
+988|Votre Moon est comparée à chaque signe de la Moon et étoile de naissance, avec les mêmes 36 points que la comparaison de Kundli. Une étoile est listée si elle atteint {1} points et obtient des points pour Nadi et pour Bhakoot. Ce choix est propre à APNStar ; les familles suivent des exceptions différentes.
+989|Les points diffèrent un peu pour une mariée et un marié. "L'un ou l'autre" montre le plus bas des deux.
+990|Le livre ancien parle d'une épouse. APNStar lit la même règle pour tout partenaire et en laisse une partie de côté (Ashtakavarga).
+991|Vous pensez à quelqu'un ?
+992|Comparer les deux Kundli
+993|C'est une tradition, pas un fait. Un signe ne peut pas dire comment quelqu'un vous traitera : ne dites donc pas oui ou non à une personne à cause de cela.
+994|Votre signe de la Moon ou votre étoile n'est pas sûr : seuls les partenaires qui conviennent dans tous les cas possibles sont listés.
+995|D'après votre signe de la Moon {1} et votre étoile de naissance {2}.
+996|Ce qu'il faut regarder dans son Kundli
+997|Nature (Gana)
+998|Chez vous : {1}
+999|Chez vous : {1}. Le même Nadi ne donne aucun point
+1000|Animal (Yoni)
+1001|Chez vous : {1}. Le moins adapté : {2}
+1002|Le maître de son signe de la Moon. Ce sont les mêmes que le vôtre ou ses amis
+1003|Moins de points
+1004|Ces signes n'obtiennent aucun point Bhakoot avec le vôtre. Certaines traditions l'annulent dans certains cas
+1005|Votre Kundli est dans cette liste
+1006|Beaucoup de familles cherchent alors un partenaire dont le Kundli y est aussi. Les traditions diffèrent
+1007|Phaladeepika (10.11) trouve le Rashi du partenaire à partir des maîtres de vos 1er et 7e domaines, {1}. Il donne plusieurs façons, qui citent beaucoup de signes. Les plus cités, {2} façons sur {3} :
+1008|Phaladeepika (10.11) trouve le Rashi du partenaire à partir des maîtres de vos 1er et 7e domaines. Il faut une heure de naissance plus exacte.
+1009|Les moments suivent Phaladeepika (10.13, 20.2 à 20.14 et 20.29), un livre ancien. Il parle surtout des longues périodes ; APNStar lit les petites de la même façon. C'est une croyance, pas un fait. Ne décidez rien sur le mariage, le travail ou l'argent à partir de cela.
+1010|Maître
+1011|{1}, dans votre domaine {2}
+1012|Planètes ici
+1013|Aucune
+1014|C'est courant : neuf planètes sont réparties sur douze domaines.
+1015|Sa période
+1016|Compté à partir de votre signe de la Moon, car l'heure de naissance n'est pas connue.
+1017|Votre signe ascendant n'est pas sûr : ces domaines peuvent donc être différents.
+1018|Planètes lentes, depuis votre signe de la Moon
+1019|Voir {1} mois par mois
+1020|le signe avant votre signe de la Moon
+1021|votre signe de la Moon
+1022|le signe après votre signe de la Moon
+1023|Saturn en {1}
+1024|Sade Sati est le temps où Saturn est dans votre signe de la Moon ou dans le signe d'avant ou d'après. Tout le monde le vit, environ tous les 29 ans, pendant environ 7 ans.
+1025|Saturn recule parfois : un tour peut donc avoir de courtes pauses. Ouvrez un tour pour les voir. Ce sont des dates seulement, pas un avertissement.
+1026|Oui, compté depuis {1}.
+1027|Pas sûr sans une heure de naissance plus exacte.
+1028|Non, à partir d'aucun des trois points.
+1029|La règle : Mars en position 1, 2, 4, 7, 8 ou 12, comptée depuis le signe ascendant, la Moon et Venus. Certaines traditions laissent la position 2, ou comptent seulement depuis le signe ascendant. Beaucoup ont aussi des exceptions, qui ne sont pas appliquées ici.
+1030|La liste couvre 6 places sur 12 : c'est donc très courant. C'est une étiquette traditionnelle, pas un fait sur un mariage.
+1031|Mars en position {1}
+1032|Il faut une heure de naissance plus exacte
+1033|Dans la liste
+1034|Pas dans la liste
+1035|La Moon a changé de signe ou d'étoile
+1036|La Moon a traversé la ligne entre Rahu et Ketu
+1037|La règle : il y a Kaal Sarp quand le Sun, la Moon, Mars, Mercury, Jupiter, Venus et Saturn sont tous du même côté.
+1038|Cela décrit un motif dans le thème. Ce n'est pas un avertissement, et rien n'a besoin d'être acheté ou fait à cause de cela.
+1039|Oui. Les sept planètes sont toutes d'un côté de la ligne entre Rahu et Ketu.
+1040|Non. Il y a des planètes des deux côtés de la ligne entre Rahu et Ketu : {1} d'un côté et {2} de l'autre.
+1041|Selon la tradition, le prénom d'un bébé peut commencer par le son de l'étoile de naissance. L'étoile est
+1042|Le son marqué correspond à cette naissance. Beaucoup de familles utilisent l'un des quatre. L'orthographe en lettres anglaises varie.
+1043|, quart {1}.
+1044|Votre vie par périodes
+1045|À quoi s'attendre, par âge
+1046|{1} ans, période {2}
+1047|En ce moment, jusqu'à {1} : {2}
+1048|Peu de changement.
+1049|Votre année {1}
+1050|, partie {1}
+1051|Votre période de vie change le {1}
+1052|La même période de vie toute l'année
+1053|Pas d'autres moments plus tard
+1054|Ouvrez pour voir les moments passés pour {1}
+1055|Maintenant, jusqu'à {1} ans
+1056|Un moment que le livre ancien lie à {1}
+1057|Prochain moment que le livre ancien lie à {1}
+1058|Pas maintenant
+1059|Pas d'autre tour dans ce calendrier
+1060|Oui, maintenant
+1061|Prochain à partir de {1}
+1062|Oui
+1063|Compté depuis {1}. Très courant.
+1064|À partir d'aucun des trois points
+1065|Toutes les planètes sont d'un côté
+1066|Des planètes des deux côtés
+1067|Étoile de naissance {1}
+1068|Votre moment
+1069|Votre vie, âge par âge
+1070|Domaines de la vie
+1071|Mariage
+1072|Carrière et emploi
+1073|Bons âges pour la carrière
+1074|Bons âges pour l'argent et la famille
+1075|Bons âges pour les revenus
+1076|Vérifications traditionnelles
+1077|Lettres pour le prénom du bébé
+1078|Gratuit, et fait à partir de ce thème. Touchez une carte pour en lire plus.
+1079|Les dates sont calculées. Ce que chaque moment peut apporter vient d'un livre ancien. C'est une croyance, pas un fait, et personne ne peut le promettre.
+1080|‹ Tous les rapports
+1081|Suivant : {1} ›
+1082|Pas d'image
+1100|Nombre de naissance
+1101|À partir de votre jour de naissance.
+1102|Nombre de vie
+1103|À partir de votre date de naissance complète.
+1104|Nombre du nom
+1105|À partir des lettres de votre nom.
+1106|Nombre du chemin de vie
+1107|Occidental
+1108|Expression
+1109|À partir de toutes les lettres de votre nom.
+1110|Nombre du cœur
+1111|Élan de l'âme
+1112|À partir des voyelles (A, E, I, O, U) de votre nom.
+1113|Nombre de personnalité
+1114|À partir des autres lettres de votre nom.
+1115|Nombre d'anniversaire
+1116|Style indien
+1117|Style occidental
+1118|Orthographe en lettres anglaises
+1119|Les nombres sont comptés à partir des lettres anglaises. Vérifiez que cette orthographe correspond à la façon dont vous écrivez votre nom.
+1120|Comment les noms hindi sont écrits
+1121|Rempli à partir de vos informations. Vous pouvez aussi essayer un autre nom ou une autre date ; rien de ce que vous tapez ici n'est enregistré.
+1122|Saisissez un nom et une date de naissance. Rien de ce que vous tapez ici n'est enregistré.
+1123|Votre point fort
+1124|Faites attention à
+1125|Chaque mois. Les chiffres de ces dates donnent votre nombre de naissance.
+1126|Chaque mois. Pour les nombres de naissance 4 et 8, le livre utilise les dates du nombre du nom, ici {1}.
+1127|Chaque mois. Pour les nombres de naissance 4 et 8, le livre préfère les dates dont les chiffres donnent 1, 3, 5 ou 6.
+1128|Le nombre le plus important dans ce style. Le livre le lie à {1}.
+1129|Comment l'utiliser au quotidien
+1130|Dates pour les projets importants
+1131|Vos jours de la semaine
+1132|La prochaine fois qu'une de vos dates tombe sur l'un d'eux : {1}
+1133|Couleurs à porter
+1134|Bonne entente
+1135|Des personnes de presque tous les nombres
+1136|Les personnes de nombre de naissance {1}
+1137|Votre nombre du nom et votre nombre de naissance sont les mêmes. C'est ce que le livre préfère : les deux vont dans le même sens.
+1138|Le nombre du nom {1} et le nombre de naissance {2} vont bien ensemble dans le livre.
+1139|Le livre n'associe pas le nombre du nom {1} au nombre de naissance {2}. Beaucoup de gens sont dans ce cas. Vous n'avez pas besoin de changer de nom.
+1140|Le livre l'utilise pour la façon dont les autres vous voient.
+1141|Le sens est le même que pour votre nombre de naissance ci-dessus.
+1142|Ce que les gens peuvent voir en vous
+1143|Utilisé aujourd'hui dans la numérologie indienne. Le livre ancien ne lui donne pas de sens à part : le sens du nombre lui-même est donc montré.
+1144|C'est le même que votre nombre de naissance : le même sens compte donc deux fois.
+1145|Ce livre n'a pas de {1}. Il additionne les chiffres : {2} = {3}.
+1146|Ce nombre est le même que votre {1} : son sens compte donc deux fois.
+1147|Chemin
+1148|Vie
+1149|Ce que, selon le livre, vous êtes ici pour apprendre.
+1150|Ce qu'il faut cultiver
+1151|Le mot clé du livre :
+1152|Votre façon d'agir au quotidien.
+1153|Métiers que le livre y associe :
+1154|Ce que vous voulez au fond de vous.
+1155|Ce à quoi vous aspirez
+1156|Que faire avec vos nombres
+1157|Utilisez votre point fort, faites attention au côté difficile et essayez un petit pas.
+1159|, les dates et les couleurs
+1160|et le travail
+1161|la maladie, la malchance, les pierres
+1162|les vies passées
+1163|Non compté : {1}. Seules les lettres A–Z comptent.
+1164|Cette date n'existe pas dans le calendrier.
+1165|Le nom n'a pas encore de lettres anglaises à compter.
+1166|Nombres affichés : {1}.
+1167|Afficher plutôt : {1}
+1168|À propos de cette méthode
+1169|D'où elle vient
+1170|Valeurs des lettres
+1171|Réduction
+1172|Comment ?
+1173|Le total avant réduction ({1}) s'appelle le nombre composé.
+1174|Pythagoricien (occidental moderne)
+1175|Son nom vient de Pythagoras, mais ce système de lettres n'est attesté que dans des livres occidentaux de la fin du 19e et du 20e siècle. Ce n'est pas une ancienne méthode indienne.
+1176|Chaque lettre prend sa place dans l'alphabet anglais, réduite de 1 à 9 (A=1 … I=9, J=1 …).
+1177|On additionne les chiffres jusqu'à n'en avoir qu'un, sauf les nombres maîtres 11, 22 et 33, qui sont gardés.
+1178|Les voyelles sont A, E, I, O, U. Y compte comme une consonne (convention d'APNStar ; certains livres traitent Y comme une voyelle).
+1179|Chaldéen (popularisé par Cheiro)
+1180|Son nom vient de l'ancienne Chaldée, mais les valeurs des lettres utilisées aujourd'hui viennent de livres du 20e siècle, surtout de Cheiro (W. J. Warner). La numérologie indienne courante (Moolank et Bhagyank) suit surtout ce système.
+1181|Les lettres valent de 1 à 8 selon des groupes de sons ; aucune lettre ne vaut 9.
+1182|Le nombre composé (le total avant réduction) est montré, puis les chiffres sont additionnés jusqu'à n'en avoir qu'un. Pas de nombres maîtres.
+1183|{1}. Total {2}{3}
+1185|Jour {1} → {2}
+1186|Chemin de vie
+1187|Anniversaire
+1188|Jour de naissance
+1189|Expression (Destinée)
+1190|Toutes les lettres du nom
+1191|Élan de l'âme (désir du cœur)
+1192|Voyelles du nom
+1193|Personnalité
+1194|Consonnes du nom
+1195|Moolank (nombre de naissance)
+1196|Bhagyank (nombre du destin)
+1197|Tous les chiffres de la date de naissance
+1198|le Sun
+1199|Créatif et sûr de vous
+1200|Des idées neuves et un esprit bien à vous
+1201|Ambition : vous avez tendance à monter dans ce que vous faites
+1202|À la tête d'un groupe, tout naturellement
+1203|L'entêtement
+1204|Ne pas aimer les limites ni les conseils
+1205|or, jaune, bronze et brun doré
+1206|Menez une petite chose cette semaine, au travail ou à la maison.
+1207|Avant de dire non, posez une question sur l'autre idée.
+1208|Partagez le mérite quand tout va bien.
+1209|De la douceur et beaucoup d'imagination
+1210|Une nature douce, artiste et romantique
+1211|Des idées inventives
+1212|Bien travailler avec un partenaire plus fort
+1213|Changer souvent de projet
+1214|Trop peu de confiance, et se sentir vite blessé
+1215|vert, crème et blanc
+1216|Choisissez un projet et gardez-le pendant un mois.
+1217|Notez chaque jour une chose que vous avez bien faite.
+1218|Faites un travail créatif avec une personne qui aime finir les choses.
+1219|De l'ambition et le sens des responsabilités
+1220|Vouloir s'élever, et travailler pour cela
+1221|Amour de l'ordre et de la discipline
+1222|Qu'on vous confie des responsabilités
+1223|Avoir l'air autoritaire
+1224|L'orgueil, qui peut créer des ennemis
+1225|violet, pourpre et mauve
+1226|Prenez en main quelque chose qui a besoin d'ordre.
+1227|Demandez au lieu d'ordonner, au moins une fois par jour.
+1228|Acceptez de l'aide. Cela ne vous rend pas plus petit.
+1229|Voir les choses autrement
+1230|Un point de vue bien à vous
+1231|Le souci de la justice et du changement
+1232|Une grande fidélité à quelques amis
+1233|Prendre trop souvent le parti opposé
+1234|Se sentir seul, ou vite blessé
+1235|bleu électrique, gris et demi-teintes douces
+1236|Utilisez votre regard différent pour réparer une chose qui ne marche pas.
+1237|Dites ce que vous approuvez avant ce que vous n'approuvez pas.
+1238|Appelez un vieil ami quand vous vous sentez seul.
+1239|De la vivacité et de l'entrain
+1240|Se faire facilement des amis
+1241|Réfléchir vite et décider vite
+1242|Se relever vite après un revers
+1243|Agir sur un coup de tête et prendre des risques, aussi avec l'argent
+1244|Épuiser son énergie, puis se mettre en colère
+1245|gris clair, blanc et teintes claires
+1246|Attendez une nuit avant de dépenser ou de signer quelque chose d'important.
+1247|Finissez une tâche avant de commencer la suivante.
+1248|Prévoyez un vrai repos, pas seulement de nouvelles choses à faire.
+1249|De la chaleur, et beaucoup d'affection autour de vous
+1250|Attirer les gens, et avoir beaucoup d'amis
+1251|Amour de la beauté, de l'art et d'une jolie maison
+1252|Être généreux avec les invités et la famille
+1253|S'entêter une fois la décision prise
+1254|Mal supporter les disputes et la jalousie
+1255|bleu, rose et rose vif
+1256|Rassemblez les gens : un repas, un appel, une petite visite.
+1257|Embellissez un coin de votre maison.
+1258|Dites non gentiment quand vous donnez trop.
+1259|Un esprit indépendant
+1260|Des idées originales et votre propre vision de la vie
+1261|Amour des voyages, des livres et des lieux lointains
+1262|Une forte intuition
+1263|L'agitation
+1264|De bons projets jamais réalisés
+1265|vert, blanc, jaune et teintes pâles
+1266|Transformez une idée en un premier pas, avec une date.
+1267|Gardez un carnet pour vos pensées et relisez-le chaque semaine.
+1268|Préparez un petit voyage ou lisez sur un nouveau lieu.
+1269|De la profondeur et de la force
+1270|Un caractère fort et des sentiments profonds
+1271|Rester fidèle à une cause contre vents et marées
+1272|Un grand cœur pour les personnes dans le besoin
+1273|Être mal compris, parce que vous cachez vos sentiments
+1274|Aller aux extrêmes
+1275|gris foncé, noir, bleu foncé et pourpre
+1276|Dites à une personne ce que vous ressentez vraiment cette semaine.
+1277|Avancez pas à pas. Un travail lent compte quand même.
+1278|Faites des pauses avant la fatigue, pas après.
+1279|Du courage et de la détermination
+1280|Du courage et une forte volonté
+1281|La réussite après un début difficile, par vos propres efforts
+1282|Bien organiser les gens
+1283|S'emporter vite et parler sans réfléchir
+1284|Mal prendre les critiques
+1285|rouge, cramoisi, rose et rose vif
+1286|Quand vous êtes en colère, attendez dix minutes avant de répondre.
+1287|Utilisez votre énergie dans le sport, le travail ou une bonne cause.
+1288|Demandez un avis sincère à une personne, et contentez-vous d'écouter.
+1289|Création
+1290|Une personnalité bien à soi
+1291|Faire confiance à son avis, tout en écoutant les autres
+1292|Lancer de nouvelles choses
+1293|Laisser partir ce qui n'est plus pour vous
+1294|Tout ramener à soi
+1295|Donner des conseils que personne n'a demandés
+1296|inventer, analyser et mettre en place des systèmes
+1297|Commencez une chose dont vous n'avez fait que parler.
+1298|Demandez deux avis, puis décidez par vous-même.
+1299|Collection
+1300|L'artisan de la paix
+1301|Du tact et l'envie de faire plaisir
+1302|Fréquenter toutes sortes de gens
+1303|Le soin des petits détails
+1304|Faire des promesses sans les tenir
+1305|Devenir négligent ou de mauvaise humeur quand ça ne va pas
+1306|la diplomatie, la politique et rapprocher les gens
+1307|Aidez deux personnes à se comprendre.
+1308|Promettez moins, et tenez chaque promesse.
+1309|Expression et contact facile
+1310|Être de bonne compagnie
+1311|Du goût pour les vêtements, l'art et le décor
+1312|Ambition et inspiration
+1313|Passer d'une chose à l'autre
+1314|Être trop critique, aussi envers soi-même
+1315|l'art, le design, le style et la critique
+1316|Créez quelque chose chaque semaine : écrire, dessiner, chanter ou cuisiner.
+1317|Finissez un cours avant de commencer le suivant.
+1318|Travail concret
+1319|De la constance et de la fiabilité
+1320|L'honnêteté, la précision et la fiabilité
+1321|Travailler dur et avec patience
+1322|Apprendre des choses utiles
+1323|Se sentir exploité, ou toujours mécontent de son travail
+1324|Refuser les idées qu'on ne peut pas prouver tout de suite
+1325|le travail technique, la planification et la construction
+1326|Faites un plan simple pour la semaine et suivez-le.
+1327|Essayez une idée nouvelle avant de dire que ça ne marchera pas.
+1328|Expérience de la vie
+1329|De la liberté et de la curiosité
+1330|suivre le changement
+1331|Accueillir la vie à bras ouverts
+1332|Les idées neuves, les voyages et la variété
+1333|Remonter le moral des autres
+1334|Abuser de ce qui fait du bien
+1335|Remettre les choses à plus tard
+1336|la vente, la publicité, la science et les nouveautés
+1337|Apprenez ou découvrez quelque chose de nouveau chaque mois.
+1338|Faites le matin, en premier, la tâche que vous évitez.
+1339|Soin
+1340|De l'attention aux autres et le sens des responsabilités
+1341|l'amour et le service
+1342|Amour de la maison, de la famille et des amis
+1343|Finir ce que l'on commence
+1344|Une présence calme et joyeuse
+1345|S'inquiéter, et aider là où personne n'a rien demandé
+1346|S'oublier soi-même
+1347|l'enseignement, la maison et les métiers du soin
+1348|Demandez "Veux-tu de l'aide ?" avant d'aider.
+1349|Gardez une heure par jour rien que pour vous.
+1350|Réflexion
+1351|Du calme et de la réflexion
+1352|Une nature calme et studieuse
+1353|Aimer la solitude
+1354|Écouter avec un esprit ouvert
+1355|Vouloir que les autres vivent selon ses théories
+1356|Être difficile à vivre
+1357|l'écriture, l'étude et la religion
+1358|Gardez un moment de calme chaque jour.
+1359|Partagez une pensée avec quelqu'un, sans la défendre.
+1360|Réussite matérielle
+1361|De l'équité et une bonne organisation
+1362|Organiser et diriger
+1363|Un bon jugement et une humeur égale
+1364|Aider les autres à réussir avec vous
+1365|Donner des ordres au lieu de travailler ensemble
+1366|Faire passer l'argent avant les gens
+1367|les affaires, la gestion et l'organisation
+1368|Mettez de l'ordre dans votre argent ou votre travail cette semaine.
+1369|Remerciez les personnes qui travaillent avec vous, en les nommant.
+1370|Amour pour tous
+1371|De la générosité et un grand cœur
+1372|l'amour de tous les êtres humains
+1373|La bonté envers toutes sortes de personnes
+1374|Le mot juste au bon moment
+1375|La sensibilité à l'art et à la musique
+1376|Se laisser gouverner par des émotions fortes
+1377|Blesser les gens avec des mots durs
+1378|l'art, le spectacle, la charité et les métiers d'aide
+1379|Donnez du temps à une cause qui vous tient à cœur.
+1380|Quand quelque chose vous contrarie, écrivez-le avant de le dire.
+1381|Romanisation courante d'APNStar
+1382|Pas de signes diacritiques ; les voyelles longues sont écrites comme les courtes (आ = a, ई = i, ऊ = u).
+1383|Le "a" inhérent après une consonne est écrit, sauf à la fin d'un mot.
+1384|Anusvara (ं) et chandrabindu (ँ) s'écrivent n ; visarga (ः) s'écrit h.
+1385|ज्ञ s'écrit gy ; क्ष ksh ; les lettres à nukta ज़ z, फ़ f, क़ q, ड़ r, ढ़ rh.
+1386|Le schwa médian (कमला -> Kamla) n'est pas enlevé automatiquement : corrigez l'orthographe si besoin.
+1400|Ligne de cœur
+1401|Traverse le haut de la paume, sous les doigts.
+1402|Ligne de tête
+1403|Traverse le milieu de la paume, depuis le côté du pouce.
+1404|Ligne de vie
+1405|Entoure la base du pouce. Elle ne montre pas combien de temps une personne vivra.
+1406|Ligne de destin
+1407|Monte au milieu de la paume, vers le majeur. Beaucoup de mains n'en ont pas.
+1408|Mont de Jupiter
+1409|Sous l'index.
+1410|Mont de Saturn
+1411|Sous le majeur.
+1412|Mont du Sun
+1413|Sous l'annulaire.
+1414|Mont de Mercury
+1415|Sous l'auriculaire.
+1416|Mont de Venus
+1417|La partie bombée à la base du pouce.
+1418|Mont de la Moon
+1419|Le bord bas de la paume, à l'opposé du pouce.
+1420|Ouverture de votre photo…
+1421|Ce fichier n'a pas pu être ouvert comme une photo. Essayez-en un autre.
+1422|Recherche de votre main… La première fois prend un peu plus de temps.
+1423|Impossible de charger le détecteur de main. Vérifiez votre connexion internet et réessayez.
+1424|Aucune main trouvée. Montrez toute la main ouverte, la paume vers l'appareil photo, avec une bonne lumière.
+1425|La main est trop petite sur cette photo. Rapprochez-vous.
+1426|La main est trop tournée. Tenez la paume bien à plat face à l'appareil photo.
+1427|Droite
+1428|Choisir une autre photo
+1429|Choisir une photo
+1430|Lecture de la main
+1431|Prenez une photo de votre paume. L'appli trouve les lignes, mesure leur longueur et leur profondeur apparentes, et vous dit ce qu'en disent deux anciens livres de chiromancie.
+1432|Ouvrez la main à plat, la paume vers l'appareil photo.
+1433|Montrez toute la main, avec le poignet et tous les doigts.
+1434|Placez-vous près d'une fenêtre, avec la lumière de côté. Les lignes profondes paraîtront alors profondes.
+1435|Votre photo reste sur ce téléphone. Elle n'est ni enregistrée ni envoyée. La première fois, l'appli charge un détecteur de main d'environ 16 MB : le Wi-Fi est donc préférable. Détecteur de main :
+1436|Étape 2 sur 3
+1437|Vérifiez vos lignes
+1438|Lignes sur ma main
+1439|Une seule ligne sur la moitié haute de votre paume ? Mettez les lignes 1 et 2 l'une sur l'autre.
+1440|Cela ressemble à une main {1}.
+1441|Veuillez cocher au moins une ligne.
+1442|Voir le sens
+1443|Utiliser une autre photo
+1444|Voici les lignes que l'appli a pu voir. Faites glisser les points jusqu'à ce que chaque couleur soit sur votre vraie ligne, du début à la fin. La longueur et la profondeur sont mesurées là.
+1445|L'appli n'a pas bien vu vos lignes. Essayez une photo plus lumineuse, ou cochez une ligne et placez-la vous-même.
+1446|C'est peut-être le dos d'une main. Si oui, prenez une photo du côté de la paume.
+1447|Trouvée sur votre photo
+1448|Pas nette ici. Beaucoup de mains n'en ont pas
+1449|Pas nette sur cette photo. Cochez pour la placer vous-même
+1450|à peu près pareille sur toute la longueur
+1451|plus profonde au début, plus légère à la fin
+1452|plus légère au début, plus profonde à la fin
+1453|profonde par endroits, légère ailleurs
+1454|Sur votre main
+1455|Longueur
+1456|Elle couvre {1} % {2}.
+1457|Profondeur
+1458|Longueur : {1} %
+1459|Profondeur : {1} % plus foncée que la peau
+1460|C'est votre choix.
+1461|Sur la photo, elle est {1} % plus foncée que la peau à côté.
+1462|Des doigts jusqu'au bord
+1463|Du début à la fin
+1464|Une partie n'est pas visible sur cette photo.
+1465|· la vôtre
+1466|Comment le sens change selon la profondeur et la longueur
+1467|Elle paraît différente sur votre vraie main ? Changez la profondeur :
+1468|moyennement profonde
+1469|moyennement longue
+1470|Ce que disent les livres anciens
+1471|Votre ligne la plus marquée : {1}.
+1472|Le livre la lit ainsi : {1}.
+1473|Vos lignes sont à peu près aussi marquées les unes que les autres.
+1474|Le livre y voit un bon équilibre.
+1475|Lisez aussi votre main {1}, et l'appli comparera les deux. Fermez ou rechargez la page avant de lire une autre personne.
+1476|Vos deux mains
+1477|Gauche : ce que vous avez reçu à la naissance. Droite : ce que vous en avez fait.
+1478|Cela n'est juste que si les deux mains appartiennent à la même personne. Deux photos peuvent avoir une lumière différente. Si une profondeur semble fausse, changez-la ci-dessus et sur l'autre main.
+1479|Étape 3 sur 3
+1480|Votre paume
+1481|Déplacer les lignes
+1482|Lire une autre main
+1483|Une photo ne peut pas mesurer la vraie profondeur. "Profondeur" veut dire ici à quel point la ligne paraît foncée et fine : cela change donc avec la lumière. Si une ligne est plus longue ou plus courte sur votre main, touchez "Déplacer les lignes" et faites glisser ses extrémités.
+1484|Les sens viennent de {1}. "Ce que vous pouvez faire" n'en vient pas : c'est du simple bon sens, écrit pour APNStar. La lecture de la main est une croyance. Personne n'a montré que les lignes disent votre caractère ou votre avenir : ne décidez donc rien sur la santé, l'argent ou le mariage à partir d'elles. Ce que les livres disent sur la maladie et la durée de la vie est laissé de côté.
+1485|C'est votre main gauche. Selon les livres, elle montre ce que vous avez reçu à la naissance. Votre main droite montre ce que vous en avez fait.
+1486|C'est votre main droite. Selon les livres, elle montre ce que vous avez fait de vous-même. Votre main gauche montre ce que vous avez reçu à la naissance.
+1487|La lumière de cette photo est plate : toutes les lignes paraissent donc légères. Pour mieux lire la profondeur, prenez une photo près d'une fenêtre, avec la lumière de côté.
+1488|Non lu : {1}.{2}
+1489|Beaucoup de mains n'ont pas de ligne de destin nette. C'est normal.
+1490|Gardez cette lecture avec les informations de {1}, pour la voir dans le Calendrier. Seuls ces mots sont gardés, sur cet appareil. Votre photo ne l'est pas.
+1491|Garder ma lecture
+1492|C'est gardé. Vous la verrez dans le Calendrier.
+1493|Votre paume, d'après votre photo
+1494|Apprendre les lignes
+1495|Les noms des lignes et des monts. Touchez-en un pour le trouver sur la main.
+1496|Une main droite, la paume vers vous.
+1497|Les quatre lignes principales
+1498|Les monts
+1499|Légère
+1500|Moyenne
+1501|Profonde
+1502|Large et légère
+1503|Courte
+1504|Longue
+1505|Vous aimez avec constance et fidélité. Vous ne le montrez pas beaucoup : on peut donc croire à de la froideur, à tort.
+1506|Dites à ceux que vous aimez que vous les aimez. Ne les laissez pas deviner.
+1507|Vos sentiments sont en équilibre : ils comptent, sans prendre le dessus.
+1508|Gardez chaque semaine du temps pour les personnes qui comptent pour vous.
+1509|Vous faites attention à vos sentiments et gardez une certaine distance.
+1510|Faites aujourd'hui un petit geste gentil sans qu'on vous le demande.
+1511|Vous avez une nature sentimentale et aimez qu'on vous montre de l'affection. Vos sentiments peuvent changer vite.
+1512|Attendez quelques jours avant d'agir sur un sentiment soudain.
+1513|Vous avez une bonne maîtrise de vous, une bonne mémoire et un but ferme. Vous réfléchissez bien avant de choisir.
+1514|Fixez-vous une date limite pour les grandes décisions, pour que la réflexion ne devienne pas de l'attente.
+1515|Votre réflexion est en équilibre avec le reste de vous.
+1516|Faites d'abord la tâche la plus difficile, quand votre esprit est frais.
+1517|Vous avez peut-être l'esprit vif et habile, mais les longues heures de concentration vous fatiguent.
+1518|Travaillez 25 minutes, puis reposez-vous 5 minutes.
+1519|Il vous est plus difficile de rester sur un seul sujet, et il se peut que vous changiez d'avis.
+1520|Finissez une chose avant de commencer la suivante. Mettez votre téléphone dans une autre pièce.
+1521|Vous avez beaucoup d'énergie et de confiance en vous. Vous savez chasser les soucis et garder votre calme quand les autres s'agitent.
+1522|Utilisez votre calme : aidez quand tout s'agite.
+1523|Votre énergie est en équilibre avec le reste de vous.
+1524|Gardez des heures régulières pour le sommeil et les repas.
+1525|Vous avancez à la volonté plus qu'à la force des muscles, et vous pouvez tenir quand c'est difficile.
+1526|Prévoyez le repos avant d'en avoir besoin.
+1527|Votre force est plus dans votre corps que dans votre volonté.
+1528|Faites des activités avec un ami. Il est plus facile de continuer ensemble.
+1529|Vous avez de très bonnes qualités pour réussir, si vous les utilisez bien.
+1530|Choisissez un point fort et utilisez-le pour une chose importante ce mois-ci.
+1531|Nette, mais pas épaisse : c'est ainsi que le livre préfère cette ligne.
+1532|Gardez un plan simple et regardez-le une fois par mois.
+1533|Beaucoup de choses sont en votre faveur, mais il faut plus d'efforts pour y arriver.
+1534|De petits pas chaque jour font plus qu'un seul grand élan.
+1535|Les choses ne viennent pas toutes seules. Il faut continuer à pousser.
+1536|Demandez de l'aide tôt. Vous n'avez pas besoin de tout faire sans les autres.
+1537|Le côté tendre de l'amour se voit moins chez vous.
+1538|Dites à une personne ce que vous ressentez. Une phrase suffit.
+1539|Vous avez assez de cœur, mais il ne commande pas tous vos choix.
+1540|Quand le cœur et la tête ne sont pas d'accord, écoutez les deux avant de choisir.
+1541|Les sentiments vous guident en tout. Vous aimez beaucoup, et la jalousie peut venir.
+1542|Si la jalousie vous prend, posez d'abord une question avec calme.
+1543|Vous avez l'esprit pratique et pensez à ce qui est devant vous.
+1544|Une fois par mois, écrivez où vous voulez être dans un an.
+1545|Vous avez une bonne capacité de réflexion, dans la normale.
+1546|Apprenez une chose nouvelle chaque mois pour la garder vive.
+1547|Vous avez une grande capacité de réflexion.
+1548|Choisissez un ou deux sujets et approfondissez-les.
+1549|La route est plus facile pour une partie de votre vie. Le reste, vous le construisez par vos efforts.
+1550|Mettez un peu de côté quand tout va bien.
+1551|De bonnes occasions vous aident pendant une bonne partie du chemin.
+1552|Quand une bonne occasion arrive, dites oui et préparez-vous bien.
+1553|De bonnes conditions vous accompagnent tout le long du chemin.
+1554|Partagez votre chance. Aidez une personne qui débute.
+1555|Les livres anciens lient la longueur de cette ligne à la durée de la vie. Personne n'a montré que c'est vrai : APNStar ne la lit donc pas.
+1556|Profonde au début puis plus légère : c'est ainsi que sont la plupart des lignes de cœur. Avec les années, vous aimez qu'on vous montre plus d'affection.
+1557|Elle devient plus profonde en chemin : vos sentiments deviennent plus stables.
+1558|Elle est profonde par endroits et légère ailleurs : vos sentiments ont des hauts et des bas.
+1559|Elle commence profonde puis s'allège : votre réflexion la plus vive vient au début des choses.
+1560|Elle devient plus profonde en chemin : votre esprit se renforce avec le temps.
+1561|Elle est profonde par endroits et légère ailleurs : vous vous concentrez par élans forts, pas tout le temps.
+1562|Elle s'allège vers la fin. C'est le cas de la plupart des lignes de vie : c'est donc normal.
+1563|Elle devient plus profonde en chemin : votre énergie grandit.
+1564|Elle est profonde par endroits et légère ailleurs : votre énergie va et vient.
+1565|Elle commence profonde puis s'allège : le début est plus facile, et plus tard vous faites plus par vos propres efforts.
+1566|Elle devient plus profonde en chemin : les choses s'améliorent avec le temps.
+1567|Elle est profonde par endroits et légère ailleurs : les bons moments vont et viennent, gardez donc quelque chose des bons.
+1568|Longue et profonde à la fois : une grande capacité de réflexion, stable et forte.
+1569|Longue mais légère : vous avez l'esprit brillant, mais ne vous surchargez pas.
+1570|Longue mais large et légère : vous avez l'esprit brillant, mais vous ne défendez pas assez vos idées.
+1571|Courte et légère : il se peut que vous suiviez trop facilement les autres.
+1572|l'amour et les sentiments sont ce que votre main dit le plus fort
+1573|la réflexion est ce que votre main dit le plus fort
+1574|l'énergie est ce que votre main dit le plus fort
+1575|votre travail et votre chemin sont ce que votre main dit le plus fort
+1576|de la largeur de votre paume
+1577|du trajet jusqu'à votre poignet
+1578|de la hauteur de votre paume
+1579|Tout pour l'amour
+1580|Elle atteint le bord de la paume, sous l'index.
+1581|Vous placez très haut la personne que vous aimez, et pouvez ne pas voir ses défauts.
+1582|Demandez un avis sincère à un bon ami quand vous tombez amoureux.
+1583|De la fidélité et de grands idéaux
+1584|Elle finit sous l'index.
+1585|En amour, vous avez de la constance, de la fidélité et de grands idéaux.
+1586|Dites à l'autre ce que vous espérez. Il ne peut pas le deviner.
+1587|Calme mais profond
+1588|Elle finit entre l'index et le majeur.
+1589|Votre amour est calme mais profond. Vous le montrez par ce que vous faites et abandonnez pour les autres.
+1590|Dites-le aussi avec des mots, de temps en temps.
+1591|De la réserve en amour
+1592|Elle finit sous le majeur.
+1593|Vous avez de la réserve en amour, et pouvez penser d'abord à vos propres besoins.
+1594|Demandez à un proche ce dont il a besoin cette semaine.
+1595|Des sentiments discrets
+1596|Elle est courte et finit avant le majeur.
+1597|Vous ne montrez pas beaucoup vos sentiments.
+1598|Cœur et tête ne font qu'un
+1599|La ligne de cœur et la ligne de tête sont une seule et même ligne.
+1600|Vous avez de l'intensité et une forte volonté, et vous vous donnez tout entier à une seule chose à la fois.
+1601|Prévoyez des pauses, et laissez les autres donner leur avis.
+1602|La ligne de cœur et la ligne de tête sont très proches.
+1603|Les sentiments et la réflexion se mélangent facilement, et vos opinions sont fermes.
+1604|Avant un grand choix, écrivez les raisons sur papier.
+1605|Il y a un espace régulier entre la ligne de cœur et la ligne de tête.
+1606|Votre jugement est équilibré.
+1607|Faites confiance à votre jugement, et aidez un ami qui n'arrive pas à décider.
+1608|Il y a un grand espace entre la ligne de cœur et la ligne de tête.
+1609|Vous avez l'esprit ouvert, mais vous pouvez prendre les décisions trop à la légère.
+1610|Donnez une date à chaque décision, et tenez-la.
+1611|Du sens pratique et de la détermination
+1612|Elle traverse presque tout droit.
+1613|Vous avez le sens pratique et la volonté de faire ce que vous prévoyez.
+1614|Laissez chaque semaine une place à une idée pour jouer.
+1615|Une imagination maîtrisée
+1616|Elle descend en pente douce.
+1617|Vous avez une bonne imagination et vous la maîtrisez.
+1618|Commencez la chose créative que vous remettez sans cesse à plus tard.
+1619|Une riche imagination
+1620|Elle descend fortement.
+1621|Votre imagination est forte, et il se peut que vous travailliez selon votre humeur.
+1622|Faites le travail difficile les bons jours. Gardez une liste courte et facile pour les autres.
+1623|Elle commence avec la ligne de vie.
+1624|Vous avez de la sensibilité et de la prudence, et pouvez sous-estimer vos talents.
+1625|Écrivez trois choses que vous faites bien. Relisez-les avant de commencer quelque chose de nouveau.
+1626|Elle commence un peu à l'écart de la ligne de vie.
+1627|Vous pensez par vous-même et jugez vite. Vous réussissez mieux avec un but clair.
+1628|Écrivez en une phrase votre but pour cette année.
+1629|Elle commence bien à l'écart de la ligne de vie.
+1630|Vous agissez vite, et changez de projet tout aussi vite.
+1631|Attendez une nuit avant de dire oui à quelque chose d'important.
+1632|Elle commence haut, près de l'index.
+1633|Vous avez de la maîtrise de vous et voulez avancer.
+1634|Choisissez un objectif et donnez-lui une heure fixe chaque jour.
+1635|Elle commence bas, près du pouce.
+1636|Vous pouvez vous emporter plus vite que vous ne le voudriez.
+1637|Comptez jusqu'à dix, ou faites une petite marche, avant de répondre.
+1638|De la chaleur et de l'entrain
+1639|Elle fait une large courbe dans la paume.
+1640|Vous avez une nature chaleureuse et une forte énergie.
+1641|Utilisez votre énergie : bougez et rencontrez des gens.
+1642|La réussite par votre propre travail
+1643|Elle part de la ligne de vie.
+1644|Votre départ peut avoir des limites, et ce sont vos efforts qui apportent la réussite.
+1645|Apprenez une compétence qui vous aide à voler de vos propres ailes.
+1646|Une vie avec beaucoup de changements
+1647|Elle part du côté de la paume, à l'opposé du pouce.
+1648|Votre chemin connaît beaucoup de changements, et les autres y jouent un grand rôle.
+1649|Gardez le contact avec les personnes qui vous ont aidé.
+1650|Elle part du milieu de la paume.
+1651|Le début peut être difficile. Ensuite, vous faites votre propre chemin.
+1652|Ne comparez pas votre départ à celui des autres.
+1653|La réussite grâce aux idées
+1654|Elle part de la ligne de tête.
+1655|La réussite vient plus tard, grâce à votre propre réflexion.
+1656|Continuez à apprendre. Il n'est pas trop tard.
+1657|Une route dégagée
+1658|Elle monte depuis le poignet.
+1659|Un chemin fort et droit dans la vie.
+1660|Fixez un but clair, pour que la route mène quelque part qui vous plaît.
+1661|Selon l'endroit où elle finit
+1662|Selon l'espace en dessous
+1663|Selon sa pente
+1664|Selon son point de départ
+1665|Selon sa courbe
+1666|Votre énergie
+1667|Elle entoure la base du pouce.
+1668|Cette ligne représente l'énergie et l'amour de la vie. Elle ne montre pas combien de temps vous vivrez.
+1669|Le sommeil, les repas et une marche chaque jour font plus pour votre énergie que n'importe quelle ligne.
+1670|Ce que représente cette ligne
+1674|La longueur et la profondeur ensemble
+1675|Plus marquée à droite : vous avez développé cela par vous-même.
+1676|Plus marquée à gauche : le don est là, et vous pouvez l'utiliser davantage.
+1677|À peu près pareille des deux côtés : vous utilisez ce que vous avez reçu à la naissance.
+1700|Les heures ce jour-là
+1701|{1} ; puis {2}
+1702|étoile
+1703|nombre
+1704|{1} contre
+1705|Dates : {1}
+1706|Jours : {1}
+1707|aucun
+1708|approximatif
+1709|position {1} depuis votre Moon
+1710|position {1} depuis votre signe ascendant
+1711|Période {1}, partie {2}
+1712|Depuis le signe ascendant
+1713|Depuis la Moon
+1714|Depuis Venus
+1715|L'horoscope de qui
+1716|Heures et Panchang complet
+1717|par ex. Entretien d'embauche
+1718|Plus dans APNStar
+1719|Remplir avec une personne enregistrée
+1720|Choisir un fichier de sauvegarde
+1721|Dessin d'une paume droite avec quatre lignes numérotées de 1 à 4 et six monts notés de A à F
+1722|Noms et positions des lieux : version réduite de
+1723|Le point fort, le côté difficile, les dates et les couleurs viennent de
+1724|Le point fort, le côté difficile et le travail viennent de
+1725|"Ce que vous pouvez faire" n'en vient pas : c'est du simple bon sens, écrit pour APNStar.
+1726|Les nombres sont une croyance, pas un fait.
+1727|Ne décidez rien sur l'argent, la santé, le travail ou le mariage à partir d'eux.
+1728|Les parties du livre sur {1} et sur le changement de nom sont laissées de côté.
+1729|Aucun numérologue n'a encore vérifié cette page.
+1730|travail
+1731|amour
+1732|famille
+1733|humeur
+1734|Partenaire
+1735|Passe dans votre {1} à {2}
+1760|Pour le nombre de naissance {1}, le livre dit d'utiliser d'autres dates pour les projets importants.
+1761|Le livre n'en dit rien de particulier pour le nombre de naissance {1}.
+1762|Le quart exact n'est pas sûr : les quatre sons sont donc montrés.
+1763|Nouvelle lune à {1}
+1764|Pleine lune à {1}
+1765|Période {1}, {2}
+1800|gauche
+1801|droite
+1802|{1} personne
+1803|{1} personnes
+1804|{1} entrée de calendrier
+1805|{1} entrées de calendrier
+1806|{1} jour
+1807|Illisible et laissé de côté : {1}.
+1808|n° 1
+1809|n° 2
+1810|n° 3
+1811|n° 4
+1812|n° 5
+1813|n° 6
+1814|n° 7
+1815|n° 8
+1816|n° 9
+1817|n° 10
+1818|n° 11
+1819|n° 12
+1820|Non
+1821|Année {1}
+1822|Choisir…
+1823|Calendrier {1}
+1824|Pour {1}
+1825|Ouvrir le Kundli de {1}
+1826|Modifier {1}
+1827|Supprimer {1}
+1828|Jour {1}
+1829|Total {1}
+1830|Voir l'horoscope
+1831|Voir mon horoscope
+1832|Votre heure de naissance n'est pas exacte : ces dates peuvent bouger d'environ 1 jour.
+1833|Votre heure de naissance n'est pas exacte : ces dates peuvent bouger d'environ {1} jours.
+1834|Car sa profondeur est moyenne
+1835|Car sa longueur est moyenne
+1836|Car elle est : {1}
+1837|unité
+1838|service
+1839|Expression de soi
+1840|paix

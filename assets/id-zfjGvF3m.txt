@@ -1,0 +1,1665 @@
+1|Bahasa
+2|Dasbor
+3|Astrologi
+4|Palmistri
+5|Baca Telapak Tangan
+6|Numerologi
+7|Permainan
+8|Kalender
+9|Profil
+10|Horoskop
+11|Kecocokan
+12|Selamat datang di APNStar
+13|Ceritakan kelahiran Anda sekali saja. Kundli, horoskop, angka, dan kalender Anda semuanya dibuat darinya.
+14|Nama Anda
+15|Tanggal lahir
+16|Waktu lahir
+17|Jam
+18|Mnt
+19|Menit
+20|am atau pm
+21|12 am adalah tengah malam. 12 pm adalah tengah hari.
+22|Saya tidak tahu waktu lahir saya
+23|Tempat lahir
+24|Ketik nama kota
+25|Ketik nama kota atau desa Anda lalu pilih dari daftar, agar kabupaten dan provinsinya tepat.
+26|Masuk
+27|Keluar
+28|Lihat-lihat dulu
+29|Saya punya file cadangan
+30|Gratis. Data Anda hanya disimpan di perangkat ini dan tidak dikirim ke mana pun. Tidak ada kata sandi, jadi siapa pun yang memakai perangkat ini bisa membukanya.
+31|Selamat datang kembali
+32|Siapa yang memakai APNStar?
+33|Orang lain
+34|Data Anda
+35|Kembali
+36|waktu tidak diketahui
+37|Silakan isi nama Anda.
+38|Silakan isi tanggal lahir Anda.
+39|Silakan isi tanggal lahir antara {1} dan hari ini.
+40|Silakan isi waktu lahir Anda, atau centang "Saya tidak tahu waktu lahir saya".
+41|Silakan pilih am atau pm untuk waktunya.
+42|Silakan pilih menit untuk waktunya.
+43|Silakan pilih jam untuk waktunya.
+44|Silakan ketik tempat lahir.
+45|Silakan pilih tempat lahir dari nama-nama di bawah kotak.
+46|“{1}” tidak ditemukan. Periksa ejaannya, atau ketik kota terdekat.
+47|Memuat tempat lainnya…
+48|Tidak ditemukan. Periksa ejaannya, atau ketik kota terdekat
+49|Bagan kelahiran Anda
+50|Tanggal, bulan, dan tahun Anda
+51|Bandingkan dua orang
+52|Seru-seruan genit untuk dewasa, 21+
+53|Hari {1} Bulan membesar
+54|Hari {1} Bulan mengecil
+55|{1}, hari lunar bulan purnama
+56|{1}, hari lunar bulan baru
+57|Sekarang {1}, sampai {2}
+58|Berikutnya: {1}
+59|Saat matahari terbit berlaku {1}, jadi kalender menamai tanggal ini menurut itu.
+60|Bintang Moon
+61|Matahari terbit
+62|Matahari terbenam
+63|Bulan Hindu
+64|sampai {1}
+65|Hari dimulai
+66|Moon terbit {1}
+67|Moon terbit setelah tengah malam
+68|{1} di India Utara
+69|Muhurat hari ini
+70|Waktu yang baik untuk memulai hal baru, sesuai lokasi Anda.
+71|Lokasi
+72|Pakai lokasi saya
+73|Matahari terbit {1}, terbenam {2}
+74|Sekarang waktu yang baik untuk mulai
+75|Tunggu dulu sebelum memulai hal baru
+76|Waktu yang biasa saja
+77|{1} berlangsung sampai {2}.
+78|Waktu baik berikutnya:
+79|Waktu baik di siang hari
+80|Waktu baik setelah matahari terbenam
+81|Jangan memulai pekerjaan baru
+82|Cara waktu ini dipilih
+83|Baik untuk segala jenis pekerjaan
+84|Baik untuk upacara dan awal yang baru
+85|Baik untuk belajar, menguasai keterampilan, dan keuntungan
+86|Baik untuk kebanyakan pekerjaan baru
+87|Baik untuk memulai perjalanan
+88|Pekerjaan baru tidak dimulai
+89|Tidak dimasukkan demi kehati-hatian; adat bisa berbeda
+90|Pernikahan, pindah rumah, dan pekerjaan baru ditunda
+93|Sekarang
+94|Hari ini
+95|Besok
+96|Siang
+97|Malam
+98|Lihat semua waktu
+99|Lihat Panchang lengkap
+100|Hari Anda
+101|Hari Anda, {1}
+102|Masuk dengan data kelahiran Anda untuk melihat hari ini dari bagan Anda sendiri.
+103|Gratis. Hanya disimpan di perangkat ini.
+104|Moon berada di
+105|Bintang hari Anda adalah
+106|Anda sedang berada dalam
+107|Angka Anda hari ini adalah
+108|periode {1}
+109|tanda {1}
+110|Apa artinya
+111|Yang akan datang untuk Anda
+112|Ubah atau tambah orang
+113|Kalender saya
+114|Ketuk hari mana saja untuk melihat Panchang-nya.
+115|Lihat hari keberuntungan Anda
+116|semua {1}
+117|Hari istimewa
+118|Purnama
+119|Bulan baru
+120|Pengingat harian
+121|Ingatkan saya setiap hari
+122|Cara APNStar menghitung ini
+123|APNStar menampilkan kalender dan bagan Hindu tradisional, yang dihitung dari astronomi. Ramalan horoskop berasal dari teks kuno dan tidak bisa dibuktikan. Ramalan tidak menggantikan nasihat medis, hukum, atau keuangan.
+124|Simpan
+125|Ubah
+126|Hapus
+127|Batal
+128|Tutup
+129|Tambah orang
+130|+ Tambah orang
+131|Orang yang tersimpan di perangkat ini. Data mereka tidak dikirim ke mana pun.
+132|Belum ada yang tersimpan. Tambahkan diri Anda atau keluarga untuk melihat bagan mereka.
+133|Cadangan
+134|Simpan cadangan
+135|Pulihkan cadangan
+136|Anda belum membuat cadangan di ponsel ini.
+137|Kredit
+138|Hoki
+139|Baik
+140|Campuran
+141|Pelan-pelan
+142|Hari hoki
+143|Hari baik
+144|Hari campuran
+145|Hari keberuntungan Anda
+146|Hari kurang beruntung: pelan-pelan
+147|Laporan
+148|Ambil foto
+149|Angka Anda
+150|Pencocokan Kundli
+151|Cocokkan
+152|Tanda terbit (Lagna)
+153|Tanda Moon (Rashi)
+154|Bintang lahir (Nakshatra)
+155|Horoskop Anda
+156|Minggu ini
+157|Bulan ini
+158|Bulan depan
+159|Semuanya
+161|Bahasa ini tidak dapat dimuat. Silakan periksa koneksi internet Anda dan coba lagi.
+162|India
+163|Dunia
+164|{1}, data Anda
+165|atau
+166|Hari yang mana
+167|ke-{1}
+168|{1} dan {2}
+169|{1} hingga {2}
+171|{1}, lalu {2}
+170|{1} sampai {2}
+172|{1} mulai {2}
+173|pukul {1}
+174|mulai {1}
+175|Sampai {1}
+176|sekarang
+177|lewat
+178|mendukung
+179|dihindari
+180|biasa
+181|Waktu hari ini
+182|{1} atau {2}
+183|Lahir
+184|area {1}
+185|area {1}:
+186|periode.
+187|mulai {1} sampai {2}
+188|{1} saat lahir
+189|Kuartal {1}
+190|pernikahan
+191|karier
+192|uang
+193|Usia {1}
+194|Moon, {1} persen terang
+195|Tempat yang cocok
+196|Bulan sebelumnya
+197|Orang tersimpan
+198|Gaya bagan
+199|{1} bergerak mundur
+200|Tempat lahir
+201|Tambahkan “{1}” lewat posisinya di peta
+202|Sambungkan ke internet sekali untuk mencari semua tempat
+203|Mei
+204|Choghadiya, {1} menurut tradisi
+205|Juga dihindari menurut tradisi
+206|Siang dan malam masing-masing dibagi menjadi delapan bagian. Menurut tradisi, sebagian baik untuk memulai sesuatu dan sebagian dihindari. Ini sistem yang terpisah dari Rahu Kaal, jadi keduanya bisa berbeda pendapat tentang jam yang sama. APNStar menampilkan keduanya dan tidak mencampurnya.
+207|Hora (jam planet)
+208|Siang dan malam masing-masing dibagi menjadi dua belas bagian, tiap bagian dinamai menurut sebuah planet.
+209|Waktu malam setelah tengah malam jatuh pada tanggal berikutnya. Ini adat kebiasaan, bukan ramalan.
+210|Menurut tradisi, pekerjaan baru tidak dimulai pada waktu ini
+211|Tidak dipakai pada hari Rabu
+212|Menurut tradisi, waktu yang baik sekitar tengah hari
+213|{1} saat matahari terbit{2}
+214|· berganti pukul {1}
+215|Hari lunar (Tithi)
+216|, lalu
+217|Bintang Moon (Nakshatra)
+218|Karana (setengah hari lunar)
+219|Hari dalam minggu (Vara)
+220|Fase Moon (Paksha)
+221|Bulan membesar (Shukla paksha)
+222|Bulan mengecil (Krishna paksha)
+223|{1} (dihitung dari bulan baru ke bulan baru){2}
+224|; {1} dalam hitungan purnama India Utara
+225|Tahun Vikram Samvat
+226|Moon terbit / terbenam
+227|Tanda Sun
+228|Tanda Moon
+229|Saat matahari terbit
+230|Dalam kalender Hindu, satu hari berlangsung dari matahari terbit sampai matahari terbit berikutnya, jadi nilai saat matahari terbit menamai hari itu. Waktu mengikuti waktu setempat di {1}.
+231|Purnima (hari lunar bulan purnama)
+232|Amavasya (hari lunar bulan baru)
+233|{1}: masuk ke {2}
+234|{1} {2}. Ketuk satu hari untuk melihat Panchang-nya.
+235|Tidak ada pada bulan ini.
+236|Posisi Sun, Moon, dan planet berasal dari catatan NASA JPL (DE441) untuk tahun 1800 sampai 2100. Catatan itu tersimpan di aplikasi, jadi posisinya dihitung di ponsel Anda dan tidak ada yang dikirim ke mana pun.
+237|Zodiak
+238|Hari mulai
+239|Moon terbit, terbenam
+240|Saat tepi atas Moon muncul atau menghilang, dengan pembiasan standar. Sebagian Panchang memakai pusat Moon, yang berbeda sekitar 5 menit
+241|Rahu Kaal, Yamaganda, Gulika
+242|Tanggal
+243|Hari raya dan hari puasa bisa mengikuti adat keluarga atau daerah. Tanyakan pada tradisi keluarga atau kuil Anda.
+244|APNStar · Dasbor
+245|APNStar · Horoskop
+246|APNStar · Kalender
+247|APNStar · Pencocokan Kundli
+249|APNStar · Numerologi
+250|APNStar · Permainan
+251|APNStar · Permainan FLAMES
+252|APNStar · Baca telapak tangan
+253|APNStar · Profil
+254|APNStar · Masuk
+255|APNStar · Spesifikasi dan rencana
+256|APNStar · Admin Pengetahuan
+269|Purnima, hari lunar bulan purnama
+270|Amavasya, hari lunar bulan baru
+271|Ekadashi (hari lunar ke-11)
+272|Sun masuk ke tanda baru (Sankranti)
+273|Sun tidak terbit dan terbenam di sini pada hari ini, jadi waktu-waktu ini tidak bisa dihitung.
+274|Tidak ada yang tersisa pada hari ini setelah waktu yang dihindari dikeluarkan.
+275|Untuk perjalanan
+276|{1}, sampai
+277|· Matahari terbit {1}, terbenam {2}
+278|Perangkat ini tidak bisa membagikan lokasinya. Ketik saja nama kota Anda.
+279|Mencari lokasi Anda…
+280|Tidak ada kota yang ditemukan di dekat Anda. Ketik saja nama kota Anda.
+281|Sekitar {1} km dari {2}. Waktunya memakai posisi Anda sendiri.
+282|Lokasi tidak diizinkan untuk halaman ini. Ketik saja nama kota Anda.
+283|Lokasi Anda tidak ditemukan. Ketik saja nama kota Anda.
+284|Siang (matahari terbit sampai terbenam) dan malam masing-masing dipotong menjadi delapan bagian, yang disebut Choghadiya. Amrit, Shubh, dan Labh adalah yang baik. Abhijit, sekitar tengah hari, juga baik, kecuali pada hari Rabu.
+285|Dari bagian-bagian ini kami keluarkan Rahu Kaal, Yamaganda, Gulika, Bhadra, serta bagian bernama Vaar Vela, Kaal Vela, dan Kaal Ratri. Yang tersisa ditampilkan sebagai waktu baik. Sebagian keluarga tidak mengeluarkan semua ini, jadi mereka bisa menghitung lebih banyak waktu baik.
+286|Semuanya dimulai dari matahari terbit dan terbenam, jadi waktunya berubah menurut tempat dan tanggal.
+287|Ini adat kebiasaan, bukan janji keberhasilan. Pernikahan, pindah rumah, atau upacara besar lainnya memerlukan muhurat yang lebih lengkap; tanyakan pada pendeta keluarga Anda.
+288|Acara
+289|Pengingat
+290|Hari lunar (tithi)
+291|hari lunar
+292|Nakshatra Moon
+293|bintang Moon
+294|Tanda Moon
+295|tanda Moon
+296|Periode yang berjalan
+297|periode Anda
+298|Planet lambat
+299|sebuah planet lambat berganti tanda
+300|Hari Anda{1}
+301|Lainnya
+302|Hari milik siapa
+303|Tambahkan waktu lahir Anda untuk melihat ini.
+304|Pindah ke tanda {1} Anda pada {2}
+305|Bintang
+306|Periode
+307|Angka
+308|Letak Moon, dihitung dari tanda tempatnya saat Anda lahir (tanda itu adalah yang ke-1).
+309|Bintang (nakshatra) hari ini dihitung dari bintang lahir Anda, dalam putaran sembilan. Masing-masing dari sembilan itu punya nama tradisional. Ini disebut Tara bala.
+310|Astrologi India membagi hidup menjadi periode planet (dasha). Ini periode yang sedang Anda jalani sekarang.
+311|Numerologi: tanggal dan bulan lahir Anda ditambahkan ke tanggal hari ini, lalu diringkas menjadi satu digit.
+312|Untuk apa yang diperkirakan teks kuno dari hal-hal ini, lihat
+313|Perhitungan lengkap
+314|Planet lambat dari Moon Anda
+315|Periode berakhir
+316|Berubah sejak hari sebelumnya
+317|Zodiak sidereal (Lahiri), rumah satu tanda penuh. Waktu untuk {1}; ubah lokasi di bagian Muhurat hari ini.
+318|, {1} dari Moon Anda
+319|, {1} dari tanda terbit Anda
+320|; lalu
+321|(perkiraan: waktu lahir tidak tepat)
+322|Tidak ada yang berarti
+323|Tidak ada perubahan dalam 12 bulan ke depan.
+324|Hanya tanggal hasil hitungan. Tidak disebut baik atau buruk.
+325|Planet
+326|{1} pindah ke {2}
+327|· {1} dari Moon Anda
+328|· sampai {1}
+329|· perkiraan
+330|Apa
+331|Jenis
+332|Tanggal
+333|Tambah
+334|Waktu (boleh kosong)
+335|Unduh untuk kalender ponsel saya (.ics)
+336|Buang
+337|Belum ada yang ditambahkan. Hanya disimpan di ponsel ini.
+338|Itu sudah ada di kalender Anda.
+339|Notifikasi
+340|Peramban ini tidak mendukung notifikasi.
+342|Notifikasi diblokir untuk APNStar. Izinkan di pengaturan peramban atau ponsel Anda, lalu aktifkan ini lagi.
+343|Mati. APNStar tidak pernah mengirim apa pun kecuali Anda mengaktifkan ini.
+344|Aktif. Ponsel Anda yang menentukan saat persis untuk memeriksa, jadi notifikasi biasanya tiba dalam beberapa jam setelah waktu pilihan Anda, dan tidak pernah setelah 10 pm.
+345|Aktif, tetapi perangkat ini tidak mengizinkan pemeriksaan di latar belakang, jadi notifikasi harian mungkin tidak tiba dengan sendirinya. Pengiriman harian yang andal di semua ponsel memerlukan server push kecil, yang direncanakan sebagai langkah nanti.
+347|Dapatkan hari lunar, bintang Moon, dan waktu matahari terbit hari ini untuk {1} sekali sehari. Tanpa perlu akun.
+348|Coba sekarang
+349|Bentuknya seperti ini: “Selasa · Shukla Ashtami. Moon di Pushya. Matahari terbit 7:09 am.” Tanpa peringatan, ramalan, atau iklan.
+350|kota Anda
+351|Sekitar
+352|Cadangan terakhir dibuat pada {1}.
+353|Orang tersimpan dan kalender mereka hanya ada di ponsel ini. Simpan file cadangan agar tidak hilang, atau untuk memindahkannya ke ponsel lain.
+354|Punya file cadangan dari sebelumnya, atau dari ponsel lain? Pulihkan di sini.
+355|File ini berisi data kelahiran dan tidak dikunci, jadi simpan di tempat yang pribadi. Pemulihan menambah ke yang sudah ada di sini dan tidak menghapus apa pun.
+356|Belum ada yang bisa dicadangkan.
+357|Cadangan {1} dikirim ke folder unduhan Anda. Simpan di tempat yang pribadi.
+358|File ini terlalu besar untuk sebuah cadangan APNStar.
+359|Sudah dipulihkan: {1} dan {2}.
+360|entri kalender
+361|entri kalender
+362|Semua orang di cadangan ini sudah ada di sini.
+364|Ruang di ponsel ini tidak cukup untuk memulihkan cadangan.
+365|Ini bukan file cadangan APNStar.
+366|Cadangan ini berasal dari APNStar yang lebih baru. Silakan perbarui aplikasinya dulu.
+367|Tidak ada data orang yang bisa dipakai di cadangan ini.
+368|Sun masuk {1},
+369|Tanggal untuk {1}. Ketuk hari mana saja untuk melihat Panchang-nya.
+370|Tanggal dalam bentuk daftar
+371|Ekadashi ditandai pada hari ketika hari lunar ke-11 sedang berjalan saat matahari terbit. Jika berjalan pada dua kali matahari terbit, kedua hari ditandai. Tanggal puasa dan hari raya bisa mengikuti adat keluarga atau daerah, jadi periksa dengan tradisi Anda. Hari raya akan ditambahkan setelah seorang ahli memeriksa aturannya.
+372|Kembali ke hari keberuntungan Anda
+373|Hari keberuntungan untuk Anda
+374|Baik untuk rencana besar, langkah pertama, pembicaraan penting.
+375|Hari yang baik untuk Anda
+376|Baik untuk pekerjaan biasa dan awal yang kecil.
+377|Hari campuran untuk Anda
+378|Sebagian tanda mendukung Anda, sebagian tidak. Pilih jam yang baik dari Muhurat.
+379|Hari yang kurang beruntung untuk Anda
+380|Selesaikan yang sudah Anda mulai. Kalau bisa, mulai hal besar di hari lain.
+381|Mendukung Anda
+382|Melawan Anda
+383|Netral
+384|kurang baik
+385|di antaranya
+386|Sampai {1}: {2}, {3}.
+387|Mulai {1}: {2}, {3}.
+388|Moon berada di {1}. Dihitung dari bintang lahir Anda, ini adalah
+389|Moon berada di {1}, yang ke
+390|dari Moon lahir Anda. Teks kuno mengatakan: {1}.
+391|Tanggalnya berjumlah
+392|, salah satu angka Anda.
+393|{1} adalah salah satu hari Anda dalam seminggu.
+394|Untuk {1} · {2} {3} {4}
+395|{1} untuk Anda
+396|tidak mendukung maupun melawan
+397|Ketiganya sepakat
+398|Telapak tangan Anda bulan ini
+399|Garis tangan tidak berubah dari hari ke hari, jadi tidak bisa membuat satu tanggal beruntung dan yang lain tidak. Garis itu bisa memberi Anda satu hal untuk dikerjakan sepanjang bulan.
+400|Baca telapak tangan saya
+401|Dari tangan {1} Anda: {2}.
+402|Satu hal untuk {1}: {2}
+403|Garis tangan tidak berubah dari hari ke hari, jadi tidak dihitung dalam tanda.
+404|Masuk dengan data kelahiran Anda untuk melihat hari hoki, hari baik, dan hari pelan-pelan Anda tiap bulan.
+405|Hari yang beruntung dan kurang beruntung bagi Anda, dari bintang lahir, tanda Moon, dan angka lahir Anda. Ketuk satu hari untuk melihat alasannya.
+406|Lihat setahun penuh
+407|{1}. Ketuk satu hari untuk melihat alasannya.
+408|Cara hari ditandai
+409|Bintang.
+410|Bintang Moon pada hari itu dihitung dari bintang lahir Anda (Tara bala). Yang ke-2, 4, 6, 8, dan 9 dalam tiap putaran sembilan adalah baik; yang ke-3, 5, dan 7 dihindari.
+411|Moon.
+412|Tanda Moon dihitung dari tanda Moon lahir Anda (Chandra bala). Yang ke-1, 3, 6, 7, 10, dan 11 adalah baik; yang ke-4, 8, dan 12 dihindari.
+413|Angka.
+414|Tanggal yang diberikan Cheiro's Book of Numbers untuk angka lahir Anda. Buku itu menyebut tanggal yang perlu dilewati hanya untuk angka lahir 4 dan 8.
+415|Bintang dan Moon bisa berubah sepanjang hari. Yang berlangsung paling lama yang dipakai, dan waktu perubahannya ditampilkan saat Anda mengetuk hari itu.
+416|Dua atau lebih mendukung Anda dan tidak ada yang melawan: hoki. Satu mendukung dan tidak ada yang melawan: baik. Lebih banyak yang melawan daripada mendukung: pelan-pelan. Selain itu: campuran. Cara menjumlahkan ini adalah cara sederhana APNStar sendiri, bukan aturan dari buku kuno.
+417|Ini adat kebiasaan, bukan fakta tentang masa depan Anda. Mohon jangan menunda ke dokter, ujian, atau hal mendesak apa pun karena sebuah tanda.
+418|Waktu lahir Anda tidak cukup tepat untuk memastikan bintang lahir atau tanda Moon Anda, jadi hanya yang pasti yang dihitung.
+419|sampai {1}, {2}
+420|Horoskop Anda sendiri
+421|12 tanda Moon
+422|Letak planet untuk tiap tanda Moon (Rashi).
+423|Horoskop India memakai tanda Moon Anda, bukan tanda Sun cara Barat. Tidak yakin dengan tanda Anda?
+424|Cari dari data kelahiran Anda
+425|Tanggal dan unsur
+426|Unsur
+427|Planet penguasa
+428|Sun di sini, zodiak India
+429|Diukur terhadap bintang-bintang. Inilah yang dipakai APNStar.
+430|Sun di sini, zodiak Barat
+431|Diukur dari musim. Sekitar 24 hari lebih awal.
+432|Tanggal ini untuk Sun, pada tahun {1}. Tanda Moon Anda memerlukan tanggal lahir lengkap, dan kadang juga waktunya.
+433|Cari tanda Moon Anda
+434|Tidak tahun ini. Saturn tidak berada di tanda ini atau di sebelahnya.
+435|Sepanjang tahun.
+436|, dan
+437|Planet-planet lainnya
+438|Pada {1} ia pindah ke {2} Anda: {3}.
+439|Planet-planet lambat
+440|Saturn berada di tanda ini atau di tanda sebelum atau sesudahnya. Tiga tanda dari dua belas selalu mengalaminya.
+441|Sun, Mercury, Venus, dan Mars
+442|Moon sepanjang minggu
+443|Planet bulan ini
+444|Moon, hari demi hari
+445|Cara membaca ini
+446|Astrologi India membagi hidup menjadi 12 area, dihitung dari tanda Moon Anda. Saat planet bergerak, masing-masing melewati area-area ini. Halaman ini menunjukkan area mana yang ditempati tiap planet, dari posisi yang sebenarnya.
+447|Untuk apa yang diperkirakan teks kuno bagi Anda, lihat
+448|horoskop Anda sendiri
+449|Minggu depan
+450|Semua tanda
+451|{1} · untuk tanda Moon ini · waktu untuk {2}
+452|Orang itu sudah setuju, atau saya orang tua atau walinya.
+453|Waktu baik
+454|Pelan-pelan saja
+455|Tenang
+456|Ya, tepat
+457|Selisih paling banyak 15 menit
+458|Selisih paling banyak satu jam
+459|Saya tidak tahu waktunya
+460|Nama
+461|Tanggal lahir
+462|Apakah Anda tahu waktu lahirnya?
+463|Tempatnya tidak ada di daftar?
+464|Pakai formulir lengkap
+465|Apa yang ingin Anda ketahui lebih dulu?
+467|Gratis. Tanpa daftar. Hanya disimpan di perangkat ini.
+468|Isi data kelahiran orang itu.
+469|Ceritakan dulu tentang Anda. Horoskop Anda dibuat dari bagan kelahiran Anda sendiri.
+470|Waktu lahir
+471|Silakan isi nama.
+472|Silakan isi tanggal lahir.
+473|Silakan isi tanggal antara {1} dan {2}.
+474|Silakan isi waktu lahir, atau pilih "Saya tidak tahu waktunya".
+475|Silakan pastikan bahwa orang ini sudah setuju sebelum menyimpan data kelahirannya.
+476|{1} lebih lemah, tertahan oleh planet lain
+477|{1} di area {2} Anda{3}{4}
+478|Mungkin, tetapi tertahan oleh planet lain: {1}
+479|Waktu yang baik untuk {1}.
+480|Campuran untuk {1}.
+481|Pelan-pelan dengan {1}.
+482|Teks kuno tidak mengatakan hal khusus di sini untuk waktu ini.
+483|{1} tidak menguasai area sendiri. Teks kuno memperkirakan {2}.
+484|di sisi yang lebih berat {1}
+485|Apa yang dibawa periode panjang ini tergantung pada tanda terbit Anda, dan itu memerlukan waktu lahir yang lebih tepat. Periode-periode kecil di bawah tidak memerlukannya.
+486|{1} berada di posisi baik dalam bagan Anda. Teks kuno memperkirakan:
+487|{1} berada di posisi lemah dalam bagan Anda, jadi teks kuno memperkirakan masa yang lebih lambat secara keseluruhan. Periode-periode kecil di dalamnya masih bisa baik.
+488|{1} kuat dalam satu hal dan lemah dalam hal lain, jadi teks kuno memperkirakan kedua sisinya.
+489|Sisi baik:
+490|Sisi berat:
+491|{1} menguasai area {2} Anda{3}: {4}.
+492|Periode {1}, sampai {2}
+493|Periode kehidupan
+494|Siklus periode 120 tahun sudah berakhir untuk tanggal lahir ini.
+495|Sedikit perubahan. Sebuah planet memberikan hasil penuhnya dalam periode-periode kecil sesudahnya.
+496|Masa yang lebih lambat. Berhati-hatilah dengan {1}.
+497|Periode kehidupan Anda
+498|Sekarang dan berikutnya
+500|{1} memerlukan waktu lahir. Perkiraan waktu pun membantu. Tanyakan pada keluarga Anda, atau lihat akta kelahiran Anda.
+501|Tambahkan waktu lahir
+502|Asal ramalan-ramalan ini
+503|Ramalan ini mengikuti
+504|, sebuah buku kuno tentang astrologi India karya Mantreswara. APNStar menghitung letak sebenarnya tiap planet, menghitung areanya dari tanda Moon Anda, dan menampilkan versi singkat dari isi bab 26 tentangnya. Periode kehidupan mengikuti bab 20.
+505|Tanda yang baik tertahan selama planet lain berada di area pasangannya. Ini disebut Vedha. Moon juga melakukan hal ini sekitar dua hari setiap kali; itu tidak ditampilkan.
+506|"Waktu baik", "Campuran", dan "Pelan-pelan saja" adalah ringkasan singkat APNStar dari baris-baris di bawahnya.
+507|Buku itu juga berbicara tentang kematian dan penyakit. APNStar tidak memasukkan baris-baris itu. Jika tidak ada hal lain yang disebutkan, Anda melihat "Masa yang lebih berat".
+508|Seorang astrolog belum memeriksa halaman ini. Buku dan astrolog lain bisa mengatakan hal yang berbeda.
+509|Ini kepercayaan lama, bukan fakta, dan tidak ada yang bisa membuktikannya. Mohon jangan memakainya untuk memutuskan soal kesehatan, uang, hukum, atau pernikahan.
+510|Untuk satu tahun penuh, hanya planet lambat yang dipakai: Jupiter, Saturn, dan Rahu.
+511|Moon berganti tanda pada hari Anda lahir, jadi tanda Moon Anda tidak pasti.
+512|Ramalan ini
+513|Tanda Moon {1}
+514|tanda terbit {1}
+515|Ubah data kelahiran
+516|Lihat planet untuk semua 12 tanda Moon
+517|Ruang di perangkat ini tidak cukup untuk menyimpan ini.
+518|Bagan Moon
+519|Bagan Rashi
+520|Gaya India Selatan
+521|Tanda Moon {1} sebagai rumah 1
+522|Bagan kelahiran. {1}. {2}. Rincian lengkap ada di tabel di bawah.
+523|{1} di rumah {2}
+524|Matahari terbit sampai terbenam dibagi 8 bagian sama; bagiannya ditentukan oleh hari
+525|Bagian ke-8 dari 15 bagian sama antara matahari terbit dan terbenam; tidak dipakai pada hari Rabu
+526|8 bagian sama untuk siang dan 8 untuk malam, menurut urutan hari
+527|12 bagian sama untuk siang dan 12 untuk malam, dimulai dengan penguasa hari itu
+528|Lahiri (Chitrapaksha), definisi Swiss Ephemeris
+529|{1}, dibaca dengan Astronomy Engine 2.x
+530|Matahari terbit setempat, tepi atas Sun, pembiasan standar
+531|Amanta (bulan baru ke bulan baru); nama purnimanta juga ditampilkan
+532|APNStar mendukung {1}–{2} M. {3} di luar rentang itu.
+533|Ekadashi tithi
+534|Adhika {1} dimulai
+535|diri Anda dan awal yang baru
+536|uang, keluarga, dan ucapan
+537|keberanian, saudara, perjalanan pendek
+538|rumah, ibu, dan kenyamanan
+539|anak, belajar, dan kreativitas
+540|pekerjaan harian dan memecahkan masalah
+541|pernikahan dan kemitraan
+542|perubahan dan hal tersembunyi
+543|guru, keyakinan, dan perjalanan jauh
+544|karier dan kehidupan di masyarakat
+545|penghasilan, teman, dan harapan
+546|istirahat, pengeluaran, dan tempat jauh
+547|Pekerjaan
+548|Uang
+549|Cinta dan pernikahan
+550|Keluarga dan anak
+551|Suasana hati dan kehidupan sehari-hari
+552|Masa yang lebih berat
+553|Pengeluaran tambahan
+554|Kelelahan, rasa kesal, dan perjalanan yang melelahkan
+555|Uang mungkin sempit, dan seseorang mungkin menyesatkan Anda
+556|Jabatan baru
+557|Uang masuk
+558|Kebahagiaan
+559|Hambatan kecil pada kenyamanan
+560|Pikiran gelisah dan saat-saat canggung
+561|Saingan mundur
+562|Kekhawatiran hilang
+563|Perjalanan melelahkan dan harga diri terluka
+564|Ketidaksenangan dari orang yang berwenang
+565|Pertengkaran dan kekhawatiran
+566|Jarak dengan kerabat
+567|Semangat menurun
+568|Sebuah tugas besar terselesaikan
+569|Jabatan dan kehormatan baru
+570|Uang mungkin sempit
+571|Pertengkaran dengan teman
+572|Nasib baik
+573|Keberhasilan
+574|Kekhawatiran
+575|Kesedihan
+576|Kelegaan
+577|Masalah tak terduga
+578|Sebuah keinginan terwujud
+579|Sukacita
+580|Pengeluaran
+581|Kata-kata tajam dan kekhawatiran
+582|Kebahagiaan dan perhiasan baru
+583|Kemunduran dalam jabatan
+584|Kesedihan karena kerabat
+585|Kekhawatiran tentang anak, atau pertengkaran dengan kerabat
+586|Keberhasilan, dan perselisihan berakhir
+587|Salah paham dengan pasangan
+588|Harga diri terluka
+589|Harga diri terluka dan tenaga lemah
+590|Usaha mungkin tidak berhasil
+591|Kelelahan
+592|Uang masuk, atau tanah dan properti
+593|Kekhawatiran tentang saingan
+594|Pertengkaran dengan pasangan
+595|Pertengkaran dengan anak
+596|Salah paham
+597|Kabar baik tentang anak
+598|Hambatan
+599|Kebahagiaan di segala hal
+600|Kemakmuran
+601|Takut merasa malu
+602|Pengeluaran besar
+603|Waktu jauh dari rumah, dan rasa tidak suka pada orang lain
+604|Orang mendengarkan perkataan Anda
+605|Rumah yang bahagia
+606|Hambatan, atau kehilangan jabatan
+607|Jarak dengan teman
+608|Dukungan dari orang yang berwenang
+609|Teman-teman yang baik
+610|Gangguan dari saingan
+611|Gangguan dari sepupu
+612|Kebahagiaan bersama pasangan
+613|Perjalanan untuk alasan yang menyenangkan
+614|Perjalanan melelahkan dan semangat menurun
+615|Menikmati hidup
+616|Risiko pada jabatan Anda
+617|Risiko pada properti
+618|Kekhawatiran tentang anak
+619|Kekhawatiran tentang properti
+620|Kenikmatan dalam segala bentuk
+621|Lebih banyak kebahagiaan dan lebih banyak teman
+622|Sebuah kejadian buruk
+623|Kesulitan bagi pasangan Anda
+624|Sebuah pertengkaran
+625|Keamanan
+626|Pekerjaan atau jabatan baru
+627|Ketegangan dengan pasangan
+628|Ketegangan dengan kerabat
+629|Uang berkurang
+630|Pikiran bingung
+631|Beban bagi pasangan Anda
+632|Perjalanan dan kekhawatiran
+633|Banyak hambatan
+634|Kehilangan rasa hormat
+635|Kehormatan istimewa
+636|Kebahagiaan dalam segala bentuk
+637|Banyak usaha untuk hasil yang sedikit
+638|Kekhawatiran tentang keluarga Anda
+639|Sebuah kerugian
+640|Sebuah keuntungan
+641|kenaikan jabatan dan kehidupan yang bahagia serta berkembang
+642|kekhawatiran, dan pergantian pekerjaan atau jabatan
+643|kebahagiaan keluarga, makanan enak, dan uang yang diperoleh lewat berbicara
+644|kata-kata ceroboh dan pengeluaran besar
+645|bantuan dari saudara dan orang lain, kabar baik, dan kehormatan
+646|nasihat buruk, saingan tersembunyi, dan harga diri terluka
+647|rumah, tanah, atau kendaraan baru, dan kenaikan pangkat
+648|kekhawatiran tentang rumah, tanah, dan teman
+649|sukacita dari anak dan kerabat, rasa hormat, dan peran yang bertanggung jawab
+650|kegelisahan, dan ketidaksenangan dari orang yang berwenang
+651|menang atas saingan, dan kemakmuran
+652|kemunduran dan kritik
+653|pernikahan atau perayaan dalam keluarga, dan perjalanan senang-senang
+654|jarak dengan pasangan, dan berkelana
+655|utang lunas, pertengkaran berakhir, dan hidup meningkat
+656|kesedihan, kritik, dan kesulitan uang
+657|kemakmuran yang awet, kebahagiaan keluarga, dan perbuatan baik
+658|kesulitan uang dan kekhawatiran tentang keluarga
+659|berhasil dalam apa yang Anda mulai, jabatan tetap, dan rasa hormat
+660|usaha yang hasilnya sedikit, dan waktu jauh dari rumah
+661|penghasilan tetap dan rumah yang bahagia
+662|kabar mengecewakan, dan disesatkan
+663|pengeluaran untuk tujuan baik, dan kehormatan
+664|uang terus keluar, dan kehilangan rasa hormat
+700|Kira-kira (selisih paling banyak 15 menit)
+701|Hanya perkiraan (selisih paling banyak satu jam)
+702|Bagan kelahiran Anda dari tanggal, waktu, dan tempat lahir Anda. Hanya disimpan di ponsel ini.
+703|Saya tidak yakin waktu tepatnya
+704|Seberapa pasti Anda mengetahuinya?
+705|Kota ini belum ada di daftar, jadi silakan tambahkan letaknya.
+706|Lintang
+707|Bujur
+708|Zona waktu
+709|Anda bisa menemukan lintang dan bujur dengan mencari nama kota di aplikasi peta apa pun.
+710|Ini bagan orang lain
+711|Ubah data
+712|Buat Kundli
+713|Buat Kundli
+714|Silakan isi waktu lahir, atau centang "Saya tidak yakin waktu tepatnya" lalu pilih "Saya tidak tahu waktunya".
+715|Lintang harus berupa angka antara −66 dan 66.
+716|Bujur harus berupa angka antara −180 dan 180.
+717|Perlu waktu lahir Anda
+718|Tanda yang terbit di timur saat lahir berganti tiap dua jam, jadi tidak bisa diketahui tanpa waktunya.
+719|Tergantung pada waktu lahir yang tepat. Periksa akta kelahiran agar pasti.
+720|tidak pasti
+721|Tanda yang terbit di timur saat Anda lahir.
+722|Tempat Moon berada. Horoskop India biasanya dibaca dari tanda ini.
+723|Kelompok bintang tempat Moon berada, salah satu dari 27.
+724|Tanda Sun (zodiak India)
+725|Astrologi India memakai zodiak berdasarkan bintang, jadi ini sering berbeda dari tanda Sun cara Barat Anda.
+726|Periode saat ini (Dasha)
+727|Astrologi India membagi hidup menjadi periode planet. Di dalamnya: {1} sampai {2}.
+728|Tanda terbit
+729|(bergerak mundur)
+730|Lahir {1}, {2}, {3} ·
+731|India Utara
+732|India Selatan
+733|{1} Su Sun, Mo Moon, Ma Mars, Me Mercury, Ju Jupiter, Ve Venus, Sa Saturn, Ra Rahu, Ke Ketu, As tanda terbit.
+734|Simpan bagan sebagai gambar
+735|Lihat semua posisi planet
+736|Tanda
+737|Derajat
+738|Bintang, bagian
+739|Kotak
+740|Cara ini dihitung
+741|{1}; {2} saat lahir
+742|Rumah
+743|Rahu dan Ketu
+744|Periode
+745|Dikonversi memakai riwayat zona waktu resmi untuk {1}, termasuk waktu perang India 1942–45.
+746|Periode kehidupan Anda, beserta usianya, ada di Laporan di bawah. Untuk hari ini dan bulan ini, lihat
+747|Bagan kelahiran
+748|Tanpa waktu lahir, tanda Moon ditampilkan sebagai kotak 1.
+749|Belah ketupat teratas adalah kotak 1 (tanda terbit Anda). Angka menunjukkan tanda: 1 = Aries … 12 = Pisces.
+750|Kotak yang ditandai adalah tanda terbit Anda.
+751|? = mungkin berbeda, karena waktu lahir tidak tepat.
+752|Hapus data dan kalender {1} dari ponsel ini? Ini tidak bisa dibatalkan.
+753|Orang tersimpan dan cadangan ada di
+754|Gambar disimpan ke folder unduhan Anda.
+755|Gambar tidak bisa dibuat di peramban ini.
+756|Pengantin wanita
+757|Pengantin pria
+758|Unsur dari kedua tanda Moon. Cara lama untuk mengelompokkan tanda, bukan kasta seseorang
+759|Jenis dari kedua tanda Moon
+760|Hitungan dari satu bintang lahir ke yang lain, dua arah
+761|Lambang hewan dari tiap bintang lahir
+762|Apakah planet penguasa kedua tanda Moon berteman
+763|Tiga kelompok bintang lahir. Namanya hanya label
+764|Jarak antara kedua tanda Moon
+765|Tiga kelompok bintang lahir yang disebut Adi, Madhya, dan Antya
+766|Waktu tidak diketahui
+767|Orang
+768|Orang lain…
+769|Bandingkan dua orang dengan skor tradisional 36 poin.
+770|Tambahkan dulu orang itu di halaman Kundli
+771|. Data yang diketik di sini tidak disimpan atau dikirim ke mana pun.
+772|Belum punya pasangan?
+773|Kundli Anda
+774|mencantumkan Rashi dan bintang yang cocok: buka Laporan, lalu Pernikahan.
+775|Silakan pilih {1}.
+776|Silakan isi tanggal lahir {1}.
+777|Silakan isi waktu lahir {1}, atau centang "Waktu tidak diketahui".
+778|Kelompok yang sama, disebut Nadi Dosha.
+779|Disebut Bhakoot Dosha.{1}
+780|Sebagian tradisi mengesampingkannya di sini, karena planet penguasanya sama atau berteman. Itu tidak diterapkan.
+781|Tidak pasti
+782|Pengantin wanita: {1} · Pengantin pria: {2}
+783|Ya, dihitung dari {1}
+784|· sebagian dari ini memerlukan waktu lahir yang lebih tepat
+785|Tepat 18 seperti biasanya
+786|Mencapai 18 seperti biasanya
+787|Di bawah 18 yang biasa
+788|Bisa di atas atau di bawah 18
+789|Cocokkan orang lain
+790|dari {1} bintang
+791|yang dicari banyak keluarga
+792|rata-rata, dari semua posisi Moon
+793|pasangan mencapai 18
+794|Delapan bagian
+795|Ini bukan bagian dari 36 poin. Ini sangat umum, dan tradisi berbeda pendapat tentang cara menghitungnya.
+796|Skor ini disebut Ashtakoot. Hanya memakai Moon pada saat tiap kelahiran: tandanya dan bintangnya. Tujuh bagian mengikuti poin yang sama dengan Drik Panchang.
+797|Untuk Yoni, tabel cetak berbeda-beda. APNStar memakai yang paling banyak dicetak, jadi bagian ini bisa berbeda 1 atau 2 poin di situs lain.
+798|Banyak tradisi punya pengecualian yang membatalkan nilai nol pada Nadi atau Bhakoot. Pengecualian itu berbeda antarkeluarga, jadi tidak ada yang diterapkan di sini. Tanyakan pada pendeta keluarga atau astrolog Anda mana yang Anda ikuti.
+799|Ini tradisi, bukan ramalan. Skor tidak bisa memberi tahu bagaimana dua orang akan memperlakukan satu sama lain. Tradisi mengaitkan Nadi dengan kesehatan dan anak, tetapi ini bukan nasihat medis; untuk itu, tanyakan pada dokter.
+800|Bintang terang sudah pasti. Bintang redup tergantung pada waktu lahir yang tepat.
+801|Tiap bintang terang bernilai satu poin.
+802|Silakan pilih dua orang yang berbeda.
+803|jarak dengan orang yang lebih tua, dan kehilangan orang yang pernah membantu Anda
+804|salah paham dan uang keluar
+805|pertengkaran dalam keluarga dan uang keluar
+806|jarak dengan orang yang lebih tua
+807|kekhawatiran, dan kesedihan karena kerabat
+808|kerugian, omongan palsu, dan waktu jauh dari rumah
+809|salah paham dengan teman, dan ketidaksenangan dari orang yang berwenang
+810|saingan, omongan palsu, uang keluar, dan waktu jauh dari rumah
+811|apa yang Anda peroleh mungkin tidak bertahan setelah periode ini berakhir
+812|Ambil tanggung jawab atas satu hal dan selesaikan dengan baik.
+813|Tetap sopan pada atasan dan orang yang lebih tua, meski Anda tidak setuju.
+814|Jaga rutinitas tidur, makan, dan istirahat yang teratur.
+815|Bicarakan salah paham sejak awal, sebelum membesar.
+816|Salurkan tenaga Anda ke pekerjaan, olahraga, atau sesuatu yang Anda bangun.
+817|Saat Anda marah, tunggu sehari sebelum menjawab.
+818|Pelajari keterampilan baru dan latih setiap minggu.
+819|Baca dan periksa semuanya sebelum Anda menandatangani atau mengirimnya.
+820|Belajarlah dari guru atau orang yang lebih berpengalaman.
+821|Luangkan waktu untuk orang yang lebih tua dan bagikan apa yang Anda tahu.
+822|Nikmati hal-hal baik, tetapi tetapkan batas pengeluaran.
+823|Berikan waktu kepada orang yang Anda sayangi, bukan hanya hadiah.
+824|Melangkahlah setahap demi setahap. Kerja teratur lebih penting daripada kecepatan.
+825|Tepati janji Anda, dan simpan catatan tertulis.
+826|Periksa fakta dua kali sebelum mempercayai janji besar.
+827|Hindari jalan pintas, dan jaga hubungan dengan teman lama.
+828|Selesaikan pekerjaan lama sebelum memulai yang baru.
+829|Jangan tanggapi gosip. Biarkan pekerjaan Anda yang berbicara.
+830|Mulailah hal yang selama ini Anda tunda.
+831|Tetapkan satu tujuan yang jelas dan tuliskan.
+832|Lakukan perubahan besar secara perlahan, satu per satu.
+833|Tanyakan pada orang yang Anda percaya sebelum mengubah pekerjaan Anda.
+834|Tabung jumlah yang tetap setiap bulan.
+835|Ucapkan hal-hal baik kepada keluarga Anda dengan lantang.
+836|Buat anggaran sederhana dan patuhi.
+837|Pikirkan dulu sebelum bicara saat Anda sedang kesal.
+838|Hubungi saudara atau sepupu Anda dan lakukan sesuatu bersama.
+839|Coba sesuatu yang perlu sedikit keberanian.
+840|Minta pendapat kedua sebelum mengikuti nasihat.
+841|Simpan rencana Anda sendiri sampai sudah siap.
+842|Perbaiki atau tingkatkan sesuatu di rumah.
+843|Luangkan lebih banyak waktu bersama ibu atau orang tua di rumah.
+844|Baca surat-surat rumah dan tanah dengan teliti sebelum memutuskan.
+845|Sisihkan satu malam dalam seminggu untuk keluarga.
+846|Pelajari atau ciptakan sesuatu yang baru.
+847|Berikan waktu dan perhatian penuh Anda kepada anak.
+848|Tetap tenang dengan anak, dan dengarkan dulu.
+849|Selesaikan satu kursus atau proyek sebelum memulai yang lain.
+850|Bereskan urusan kecil sebelum menjadi besar.
+851|Selesaikan perselisihan lama.
+852|Pecah masalah besar menjadi tugas-tugas harian yang kecil.
+853|Jangan masukkan kritik ke dalam hati. Ambil bagian yang berguna lalu lanjutkan.
+854|Mintalah bantuan sejak awal di tempat kerja.
+855|Luangkan waktu untuk pasangan Anda, atau temui orang baru.
+856|Sepakati rencana bersama dan tuliskan jika menyangkut uang.
+857|Bicaralah terbuka dengan pasangan Anda setiap minggu.
+858|Jangan memutuskan hal penting tentang suatu hubungan saat sedang marah.
+859|Lunasi utang Anda.
+860|Akhiri pertengkaran lama.
+861|Sisihkan sebagian uang untuk hal tak terduga.
+862|Hindari pinjaman baru dan rencana berisiko jika bisa.
+863|Ceritakan apa yang mengkhawatirkan Anda kepada orang yang Anda percaya.
+864|Rencanakan perjalanan, atau pelajari sesuatu yang Anda minati.
+865|Berterima kasihlah kepada seorang guru, dan bantulah seseorang.
+866|Rencanakan uang sebelum perjalanan jauh.
+867|Dengarkan orang yang lebih tua, lalu putuskan sendiri.
+868|Mintalah peran yang Anda inginkan, atau lamar yang baru.
+869|Tunjukkan karya Anda kepada orang yang bisa membantu.
+870|Kerjakan pekerjaan Anda sekarang dengan baik sebelum berganti pekerjaan.
+871|Sisakan waktu untuk rumah, meski pekerjaan sedang sibuk.
+872|Temui orang di bidang Anda dan tetap berhubungan.
+873|Sisihkan sebagian dari penghasilan baru.
+874|Hati-hati dengan tawaran yang terdengar terlalu bagus.
+875|Jangan mengandalkan uang sebelum benar-benar Anda terima.
+876|Beristirahatlah dengan cukup, dan berikan waktu atau uang untuk tujuan yang Anda sukai.
+877|Rencanakan perjalanan yang sudah lama Anda inginkan.
+878|Catat pengeluaran Anda selama satu bulan.
+879|Sisakan waktu tenang untuk diri sendiri, dan tidur tepat waktu.
+880|Bandingkan harga dan aturan sebelum bepergian jauh.
+881|Untuk anak: jaga rutinitas yang teratur, dengan bermain, cerita, dan istirahat.
+882|Pujilah usahanya, dan dengarkan saat ia sedang kesal.
+883|Ayanamsa Lahiri (Chitrapaksha), sidereal
+884|Satu tanda satu rumah (tanda terbit adalah rumah 1)
+885|Simpul bulan rata-rata; Ketu berjarak 180° dari Rahu
+886|Vimshottari, siklus 120 tahun, dari Moon saat lahir; satu tahun adalah kembalinya Sun ke bintang yang sama (365.2564 hari)
+887|Geosentris, tampak; {1}, dibaca dengan Astronomy Engine 2.x
+891|Tepat (dari catatan)
+892|Tidak diketahui
+893|Kuda
+894|Gajah
+895|Domba
+896|Ular
+897|Anjing
+898|Kucing
+899|Tikus
+900|Sapi
+901|Kerbau
+902|Harimau
+903|Rusa
+904|Monyet
+905|Garangan
+906|Singa
+907|Periode {1}, subperiode {2} dimulai
+908|Vimshottari dasha
+909|{1} masuk ke tanda baru
+910|Transit (gochara) planet lambat
+911|keberhasilan lewat kerja yang berani, ketenaran, dan tugas yang tekun
+912|pertengkaran, kekhawatiran, dan ketidaksenangan dari orang yang berwenang
+913|pikiran tenang, berhasil dalam pekerjaan, makanan enak, dan rumah yang bahagia
+914|uang lewat tanah, usaha, dan orang yang berwenang
+915|teman baik, ilmu, tutur kata yang baik, dan kedudukan terhormat
+916|perbuatan baik, rasa hormat, anak, teman, dan keinginan yang terwujud
+917|kenyamanan, kendaraan, perhiasan, ilmu, perjalanan, dan uang dari perdagangan
+918|uang lewat perjuangan, dan bantuan dari orang yang bekerja untuk Anda
+919|kekayaan, kehormatan, keinginan yang terwujud, dan kebahagiaan di rumah
+920|gesekan dengan orang yang berwenang, omongan palsu, dan rencana yang tidak berjalan
+921|Api
+922|Tanah
+923|Udara
+924|Air
+925|tanda terbit
+926|Moon
+927|Ini memerlukan waktu lahir yang lebih tepat. Moon berganti tanda atau bintang dalam rentang waktu yang Anda berikan, jadi jawabannya bisa salah.
+928|Lahir sampai usia {1}
+929|Lahir sampai di bawah 1
+930|Usia {1} sampai {2}
+932|Usia dan tanggal memerlukan waktu lahir yang lebih tepat. Moon bergerak cepat, jadi tanpanya bisa meleset berbulan-bulan atau bertahun-tahun.
+933|{1}Untuk kelahiran ini, satu menit waktu lahir menggeser setiap tanggal sekitar {2}. Aplikasi lain bisa berbeda beberapa hari, karena sebagian memulai zodiak pada titik yang agak berbeda.
+934|Waktu lahir Anda tidak tepat, jadi tanggal-tanggal ini bisa bergeser sekitar {1} ke dua arah.
+935|Usia
+936|Apa yang diperkirakan buku
+937|Apa yang bisa diharapkan
+938|Tantangan
+939|Tantangan yang mungkin Anda hadapi
+940|Yang bisa Anda lakukan
+941|Periode {1} yang lebih panjang di sekitarnya:
+942|Sedikit perubahan. Buku itu mengatakan sebuah planet memberi sedikit dalam periode kecilnya sendiri.
+943|Buku itu memperkirakan kemajuan yang lambat dalam {1}.
+944|Buku itu tidak menyebut tantangan apa pun untuk waktu singkat ini sendiri.
+945|Buku itu memperkirakan masa yang lebih lambat secara keseluruhan, tetapi periode-periode kecil di dalamnya masih bisa baik.
+946|Buku itu tidak menyebut tantangan khusus untuk periode ini.
+947|Bagian yang lebih baik, menurut usia: {1}.
+948|Bagian yang lebih lambat, menurut usia: {1}.
+949|{1} berada di area {2} Anda: {3}.
+950|berada di posisi baik
+951|kuat dalam satu hal dan lemah dalam hal lain
+952|berada di posisi lemah
+953|{1} menguasai area {2} Anda{3}: {4}. {5} Dalam bagan Anda, planet ini {6}.
+954|{1} tidak menguasai area sendiri. {2}
+955|Tanda terbit Anda tidak pasti, jadi hanya makna umum planet ini yang ditampilkan.
+956|Sekarang usia {1}. Periode {2}, sampai usia {3}.
+957|Saat ini, sampai {1}: {2}
+958|Seluruh hidup Anda
+959|Ketuk sebuah usia untuk melihat lebih banyak.
+960|Berikutnya, mulai {1}: {2}
+961|Periode {1} · {2}
+962|Di dalam periode ini
+963|"Apa yang bisa diharapkan" dan "Tantangan" berasal dari sebuah buku kuno. "Yang bisa Anda lakukan" tidak: itu hanya akal sehat biasa, ditulis untuk APNStar. Jika ada yang membuat Anda khawatir, bicaralah dengan orang yang Anda percaya.
+964|Dari mana asalnya
+965|Tanggalnya dihitung dari Moon saat lahir (Vimshottari Dasha, siklus 120 tahun). Maknanya adalah versi singkat dari
+966|, sebuah buku kuno karya Mantreswara: bab 19 dan 20.
+967|Buku itu juga berbicara tentang kematian dan penyakit. APNStar tidak memasukkan baris-baris itu. "Waktu baik", "Campuran", dan "Pelan-pelan saja" adalah ringkasan singkat APNStar. Seorang astrolog belum memeriksa halaman ini.
+968|Periode {1}, subperiode {2}
+969|· {1} menguasai area ini
+970|Buku kuno itu tidak memberikan waktu khusus untuk ini antara usia 18 dan 75.
+971|menguasai area pernikahan
+972|berada di area pernikahan
+973|memandang area pernikahan
+974|Pada usia berapa
+975|Ini memerlukan waktu lahir yang lebih tepat, karena tergantung pada tanda terbit.
+976|Buku kuno itu mengaitkan pernikahan dengan periode planet-planet ini: {1}.
+977|Usia 18 sampai 50 ditampilkan. Ini adalah masa ketika buku itu mengatakan pernikahan mungkin datang. Itu tidak berarti pasti terjadi, atau bahwa waktu lain salah.
+978|· kedua planet terkait, jenis yang lebih kuat
+979|Salah satu
+980|Pengantin wanita
+981|Pengantin pria
+982|Tidak ada tanda yang lolos dengan pasti. Waktu lahir yang lebih tepat akan membantu di sini.
+983|Juga ada dalam buku kuno
+984|Pasangan yang cocok untuk Anda
+985|{1} Ini adalah tanda zodiak India pasangan (Rashi, tanda Moon), yang terbaik lebih dulu, beserta bintang lahirnya (Nakshatra) dan poin dari 36.
+986|Apa kata buku kuno
+987|Cara ini dihitung
+988|Moon Anda dibandingkan dengan setiap tanda Moon dan bintang lahir, memakai 36 poin yang sama seperti pencocokan Kundli. Sebuah bintang dicantumkan jika mencapai {1} poin dan mendapat poin untuk Nadi dan Bhakoot sekaligus. Pilihan itu milik APNStar sendiri; tiap keluarga mengikuti pengecualian yang berbeda.
+989|Poinnya sedikit berbeda untuk pengantin wanita dan pria. "Salah satu" menampilkan yang lebih rendah dari keduanya.
+990|Buku kuno itu berbicara tentang istri. APNStar membaca aturan yang sama untuk pasangan siapa pun, dan tidak memasukkan satu bagiannya (Ashtakavarga).
+991|Sudah punya seseorang dalam pikiran?
+992|Cocokkan kedua Kundli
+993|Ini tradisi, bukan fakta. Sebuah tanda tidak bisa memberi tahu bagaimana seseorang akan memperlakukan Anda, jadi mohon jangan menerima atau menolak seseorang karenanya.
+994|Tanda Moon atau bintang Anda tidak pasti, jadi hanya pasangan yang cocok dengan semua kemungkinan yang dicantumkan.
+995|Dari tanda Moon Anda {1} dan bintang lahir {2}.
+996|Yang perlu dicari di Kundli mereka
+997|Sifat (Gana)
+998|Milik Anda: {1}
+999|Milik Anda: {1}. Nadi yang sama tidak mendapat poin
+1000|Hewan (Yoni)
+1001|Milik Anda: {1}. Paling tidak cocok: {2}
+1002|Penguasa tanda Moon mereka. Ini sama dengan milik Anda atau berteman dengannya
+1003|Poin lebih sedikit
+1004|Tanda-tanda ini tidak mendapat poin Bhakoot dengan tanda Anda. Sebagian tradisi mengesampingkannya dalam kasus tertentu
+1005|Milik Anda tercantum
+1006|Banyak keluarga lalu mencari pasangan yang juga memilikinya. Tradisi berbeda-beda
+1007|Phaladeepika (10.11) menemukan Rashi pasangan dari penguasa area ke-1 dan ke-7 Anda, {1}. Buku itu memberi beberapa cara, dan cara-cara itu menyebut banyak tanda. Yang paling sering disebut, {2} dari {3} cara:
+1008|Phaladeepika (10.11) menemukan Rashi pasangan dari penguasa area ke-1 dan ke-7 Anda. Ini memerlukan waktu lahir yang lebih tepat.
+1009|Waktunya mengikuti Phaladeepika (10.13, 20.2 sampai 20.14, dan 20.29), sebuah buku kuno. Buku itu kebanyakan berbicara tentang periode panjang; APNStar membaca periode yang lebih kecil dengan cara yang sama. Ini kepercayaan, bukan fakta. Mohon jangan memutuskan soal pernikahan, pekerjaan, atau uang berdasarkan ini.
+1010|Penguasa
+1011|{1}, di area {2} Anda
+1012|Planet di sini
+1013|Tidak ada
+1014|Ini umum: sembilan planet tersebar di dua belas area.
+1015|Periodenya
+1016|Dihitung dari tanda Moon Anda, karena waktu lahir tidak diketahui.
+1017|Tanda terbit Anda tidak pasti, jadi area-area ini bisa berbeda.
+1018|Planet lambat, dari tanda Moon Anda
+1019|Lihat {1} bulan demi bulan
+1020|tanda sebelum tanda Moon Anda
+1021|tanda Moon Anda
+1022|tanda sesudah tanda Moon Anda
+1023|Saturn di {1}
+1024|Sade Sati adalah masa ketika Saturn berada di tanda Moon Anda atau di tanda sebelum atau sesudahnya. Semua orang mengalaminya, kira-kira setiap 29 tahun, selama sekitar 7 tahun.
+1025|Saturn kadang bergerak mundur, jadi satu putaran bisa punya jeda pendek. Buka satu putaran untuk melihatnya. Ini hanya tanggal, bukan peringatan.
+1026|Ya, dihitung dari {1}.
+1027|Tidak pasti tanpa waktu lahir yang lebih tepat.
+1028|Tidak, tidak dari satu pun dari tiga titik itu.
+1029|Aturannya: Mars di posisi ke-1, 2, 4, 7, 8, atau 12, dihitung dari tanda terbit, Moon, dan Venus. Sebagian tradisi tidak memasukkan posisi ke-2, atau hanya menghitung dari tanda terbit. Banyak juga yang punya pengecualian, yang tidak diterapkan di sini.
+1030|Daftar ini mencakup 6 dari 12 tempat, jadi ini sangat umum. Ini label tradisional, bukan fakta tentang pernikahan apa pun.
+1031|Mars di posisi {1}
+1032|Memerlukan waktu lahir yang lebih tepat
+1033|Ada dalam daftar
+1034|Tidak ada dalam daftar
+1035|Moon berganti tanda atau bintang
+1036|Moon melintasi garis antara Rahu dan Ketu
+1037|Aturannya: Kaal Sarp terjadi ketika Sun, Moon, Mars, Mercury, Jupiter, Venus, dan Saturn semuanya berada di sisi yang sama.
+1038|Ini menggambarkan sebuah pola dalam bagan. Ini bukan peringatan, dan tidak ada yang perlu dibeli atau dilakukan karenanya.
+1039|Ya. Ketujuh planet berada di satu sisi garis antara Rahu dan Ketu.
+1040|Tidak. Planet berada di kedua sisi garis antara Rahu dan Ketu: {1} di satu sisi dan {2} di sisi lain.
+1041|Menurut tradisi, nama bayi bisa dimulai dengan bunyi bintang lahirnya. Bintangnya adalah
+1042|Bunyi yang ditandai milik kelahiran ini. Banyak keluarga memakai salah satu dari keempatnya. Ejaan dalam bahasa Inggris bervariasi.
+1043|, kuartal {1}.
+1044|Hidup Anda dalam periode
+1045|Apa yang bisa diharapkan, menurut usia
+1046|Usia {1}, periode {2}
+1047|Sekarang, sampai {1}: {2}
+1048|Sedikit perubahan.
+1049|Tahun {1} Anda
+1050|, bagian {1}
+1051|Periode kehidupan Anda berganti pada {1}
+1052|Periode kehidupan yang sama sepanjang tahun
+1053|Tidak ada waktu lagi sesudahnya
+1054|Buka untuk melihat waktu yang lalu untuk {1}
+1055|Sekarang, sampai usia {1}
+1056|Masa yang dikaitkan buku kuno dengan {1}
+1057|Masa berikutnya yang dikaitkan buku kuno dengan {1}
+1058|Tidak sekarang
+1059|Tidak ada putaran lagi dalam kalender ini
+1060|Ya, sekarang
+1061|Berikutnya mulai {1}
+1062|Ya
+1063|Dihitung dari {1}. Sangat umum.
+1064|Tidak dari satu pun dari tiga titik itu
+1065|Semua planet ada di satu sisi
+1066|Planet ada di kedua sisi
+1067|Bintang lahir {1}
+1068|Waktu Anda
+1069|Hidup Anda, usia demi usia
+1070|Bagian hidup
+1071|Pernikahan
+1072|Karier dan pekerjaan
+1073|Usia baik untuk karier
+1074|Usia baik untuk uang dan keluarga
+1075|Usia baik untuk penghasilan
+1076|Pemeriksaan tradisional
+1077|Huruf nama bayi
+1078|Gratis, dan dibuat dari bagan ini. Ketuk sebuah kartu untuk membaca lebih lanjut.
+1079|Tanggalnya dihitung. Apa yang mungkin dibawa tiap masa berasal dari sebuah buku kuno. Ini kepercayaan, bukan fakta, dan tidak ada yang bisa menjanjikannya.
+1080|‹ Semua laporan
+1081|Berikutnya: {1} ›
+1082|Tanpa gambar
+1100|Angka lahir
+1101|Dari tanggal Anda lahir.
+1102|Angka hidup
+1103|Dari tanggal lahir lengkap Anda.
+1104|Angka nama
+1105|Dari huruf-huruf nama Anda.
+1106|Angka Life Path
+1107|Barat
+1108|Ekspresi
+1109|Dari semua huruf nama Anda.
+1110|Angka hati
+1111|Dorongan Jiwa
+1112|Dari huruf vokal (A, E, I, O, U) nama Anda.
+1113|Angka kepribadian
+1114|Dari huruf-huruf lain dalam nama Anda.
+1115|Angka hari lahir
+1116|Gaya India
+1117|Gaya Barat
+1118|Ejaan dalam huruf Inggris
+1119|Angka dihitung dari huruf Inggris. Silakan periksa bahwa ejaan ini sama dengan cara Anda menulis nama.
+1120|Cara nama Hindi dieja
+1121|Diisi dari data Anda. Anda juga bisa mencoba nama atau tanggal lain; apa pun yang Anda ketik di sini tidak disimpan.
+1122|Isi nama dan tanggal lahir. Apa pun yang Anda ketik di sini tidak disimpan.
+1123|Sisi kuat Anda
+1124|Berhati-hatilah dengan
+1125|Setiap bulan. Tanggal-tanggal ini berjumlah sama dengan angka lahir Anda.
+1126|Setiap bulan. Untuk angka lahir 4 dan 8, buku itu memakai tanggal dari angka nama, di sini {1}.
+1127|Setiap bulan. Untuk angka lahir 4 dan 8, buku itu lebih memilih tanggal yang berjumlah 1, 3, 5, atau 6.
+1128|Angka terpenting dalam gaya ini. Buku itu mengaitkannya dengan {1}.
+1129|Cara memakainya sehari-hari
+1130|Tanggal untuk rencana penting
+1131|Hari-hari Anda dalam seminggu
+1132|Berikutnya salah satu tanggal Anda jatuh pada salah satu hari itu: {1}
+1133|Warna untuk dipakai
+1134|Teman yang cocok
+1135|Orang dari hampir semua angka
+1136|Orang dengan angka lahir {1}
+1137|Angka nama dan angka lahir Anda sama. Buku itu paling menyukai ini: keduanya menarik ke arah yang sama.
+1138|Angka nama {1} dan angka lahir {2} cocok menurut buku itu.
+1139|Buku itu tidak memasangkan angka nama {1} dengan angka lahir {2}. Banyak orang mengalaminya. Anda tidak perlu mengganti nama.
+1140|Buku itu memakainya untuk cara Anda terlihat oleh orang lain.
+1141|Maknanya sama seperti untuk angka lahir Anda di atas.
+1142|Apa yang mungkin dilihat orang pada diri Anda
+1143|Dipakai dalam numerologi India sekarang. Buku kuno tidak memberi makna tersendiri untuknya, jadi makna angka itu sendiri yang ditampilkan.
+1144|Sama dengan angka lahir Anda, jadi makna yang sama dihitung dua kali.
+1145|Buku ini tidak punya {1}. Buku ini menjumlahkan digitnya: {2} = {3}.
+1146|Angkanya sama dengan {1} Anda, jadi maknanya dihitung dua kali.
+1147|Jalan
+1148|Hidup
+1149|Apa yang menurut buku itu perlu Anda pelajari di sini.
+1150|Apa yang perlu dikembangkan
+1151|Kata kunci dalam buku:
+1152|Cara Anda bertindak dalam kehidupan sehari-hari.
+1153|Pekerjaan yang dikaitkan buku itu dengannya:
+1154|Apa yang Anda inginkan jauh di dalam hati.
+1155|Apa yang Anda dambakan
+1156|Apa yang bisa dilakukan dengan angka Anda
+1157|Pakai sisi kuat Anda, berhati-hati dengan sisi berat, dan coba satu langkah kecil.
+1159|, tanggal dan warnanya
+1160|dan pekerjaan
+1161|penyakit, nasib buruk, batu permata
+1162|kehidupan lampau
+1163|Tidak dihitung: {1}. Hanya huruf A–Z yang dihitung.
+1164|Tanggal itu tidak ada di kalender.
+1165|Namanya belum punya huruf Inggris untuk dihitung.
+1166|Menampilkan angka {1}.
+1167|Tampilkan {1} saja
+1168|Tentang metode ini
+1169|Asalnya
+1170|Nilai huruf
+1171|Meringkas
+1172|Bagaimana?
+1173|Jumlah sebelum diringkas ({1}) disebut angka majemuk.
+1174|Pythagorean (Barat modern)
+1175|Dinamai menurut Pythagoras, tetapi sistem hurufnya sendiri tercatat dalam buku-buku Barat akhir abad ke-19 dan abad ke-20. Ini bukan metode India kuno.
+1176|Tiap huruf mengambil urutannya dalam abjad Inggris, diringkas menjadi 1–9 (A=1 … I=9, J=1 …).
+1177|Jumlahkan digit sampai tersisa satu digit, kecuali angka master 11, 22, dan 33, yang dipertahankan.
+1178|Huruf vokal adalah A, E, I, O, U. Y dihitung sebagai konsonan (kesepakatan APNStar; sebagian buku menganggap Y sebagai vokal).
+1179|Chaldean (dipopulerkan oleh Cheiro)
+1180|Dinamai menurut Chaldea kuno, tetapi nilai huruf yang dipakai sekarang berasal dari buku abad ke-20, terutama Cheiro (W. J. Warner). Numerologi India populer (Moolank dan Bhagyank) kebanyakan mengikuti sistem ini.
+1181|Huruf bernilai 1–8 menurut kelompok bunyi; tidak ada huruf yang diberi 9.
+1182|Angka majemuk (jumlah sebelum diringkas) ditampilkan, lalu digit dijumlahkan sampai tersisa satu digit. Tanpa angka master.
+1183|{1}. Total {2}{3}
+1185|Hari {1} → {2}
+1186|Life Path
+1187|Hari lahir
+1188|Tanggal kelahiran
+1189|Ekspresi (Takdir)
+1190|Semua huruf nama
+1191|Dorongan Jiwa (Hasrat Hati)
+1192|Huruf vokal nama
+1193|Kepribadian
+1194|Huruf konsonan nama
+1195|Moolank (angka lahir)
+1196|Bhagyank (angka takdir)
+1197|Semua digit tanggal lahir
+1198|Sun
+1199|Kreatif dan percaya diri
+1200|Ide baru, dan pikiran sendiri
+1201|Ambisi: Anda cenderung naik dalam apa yang Anda kerjakan
+1202|Pemimpin alami dalam kelompok
+1203|Sifat keras kepala
+1204|Tidak suka batasan atau nasihat apa pun
+1205|emas, kuning, perunggu, dan cokelat keemasan
+1206|Pimpin satu hal kecil minggu ini, di tempat kerja atau di rumah.
+1207|Sebelum Anda berkata tidak, ajukan satu pertanyaan tentang ide yang lain.
+1208|Bagikan pujiannya saat berjalan baik.
+1209|Lembut dan penuh imajinasi
+1210|Sifat yang lembut, artistik, dan romantis
+1211|Ide-ide yang inventif
+1212|Bekerja baik dengan mitra yang lebih kuat
+1213|Sering mengubah rencana
+1214|Kurang percaya diri, dan mudah tersinggung
+1215|hijau, krem, dan putih
+1216|Pilih satu rencana dan jalani selama sebulan.
+1217|Tuliskan satu hal yang Anda lakukan dengan baik setiap hari.
+1218|Kerjakan karya kreatif dengan orang yang suka menuntaskan sesuatu.
+1219|Ambisius dan bertanggung jawab
+1220|Ingin maju, dan bekerja untuk itu
+1221|Cinta pada keteraturan dan disiplin
+1222|Dipercaya memegang tanggung jawab
+1223|Terdengar suka memerintah
+1224|Kesombongan, yang bisa menimbulkan musuh
+1225|violet, ungu, dan lembayung muda
+1226|Ambil kendali atas sesuatu yang perlu ditata.
+1227|Bertanyalah, bukan menyuruh, setidaknya sekali sehari.
+1228|Terimalah bantuan. Itu tidak membuat Anda lebih kecil.
+1229|Melihat segala sesuatu dengan cara berbeda
+1230|Pandangan sendiri
+1231|Peduli pada keadilan dan perubahan
+1232|Kesetiaan mendalam pada beberapa teman
+1233|Terlalu sering mengambil sisi berlawanan
+1234|Merasa kesepian, atau terlalu mudah tersinggung
+1235|biru elektrik, abu-abu, dan warna-warna lembut
+1236|Gunakan pandangan Anda yang berbeda untuk memperbaiki satu hal yang tidak berjalan.
+1237|Katakan apa yang Anda setujui sebelum apa yang tidak Anda setujui.
+1238|Hubungi teman lama saat Anda merasa sendirian.
+1239|Cepat dan lincah
+1240|Mudah berteman
+1241|Cepat berpikir dan cepat memutuskan
+1242|Cepat bangkit lagi setelah kemunduran
+1243|Bertindak menurut dorongan hati dan mengambil risiko, juga soal uang
+1244|Menghabiskan tenaga, lalu mudah marah
+1245|abu-abu muda, putih, dan warna terang
+1246|Tunggu semalam sebelum membelanjakan atau menandatangani hal besar.
+1247|Selesaikan satu tugas sebelum memulai berikutnya.
+1248|Rencanakan istirahat yang sungguhan, bukan hanya hal baru untuk dikerjakan.
+1249|Hangat dan disayangi
+1250|Menarik orang mendekat, dan banyak teman
+1251|Cinta pada keindahan, seni, dan rumah yang nyaman
+1252|Murah hati kepada tamu dan keluarga
+1253|Keras kepala begitu pikiran sudah bulat
+1254|Sulit menanggung pertengkaran dan kecemburuan
+1255|biru, mawar, dan merah muda
+1256|Kumpulkan orang: makan bersama, telepon, kunjungan singkat.
+1257|Buat satu sudut rumah Anda lebih indah.
+1258|Katakan tidak dengan ramah saat Anda memberi terlalu banyak.
+1259|Pemikir yang mandiri
+1260|Ide asli dan pandangan hidup sendiri
+1261|Cinta pada perjalanan, buku, dan tempat jauh
+1262|Intuisi yang kuat
+1263|Sifat gelisah
+1264|Rencana bagus yang tidak pernah dijalankan
+1265|hijau, putih, kuning, dan warna pucat
+1266|Ubah satu ide menjadi langkah pertama yang bertanggal.
+1267|Simpan buku catatan untuk pikiran Anda, dan baca setiap minggu.
+1268|Rencanakan perjalanan singkat atau baca tentang tempat baru.
+1269|Dalam dan kuat
+1270|Watak kuat dan perasaan yang dalam
+1271|Setia pada suatu perjuangan melawan segala rintangan
+1272|Hati yang hangat bagi orang yang membutuhkan
+1273|Disalahpahami, karena Anda menyembunyikan perasaan
+1274|Bersikap berlebihan hingga ekstrem
+1275|abu-abu tua, hitam, biru tua, dan ungu
+1276|Ceritakan kepada satu orang apa yang benar-benar Anda rasakan minggu ini.
+1277|Melangkahlah setahap demi setahap. Kerja lambat tetap berarti.
+1278|Beristirahatlah sebelum lelah, bukan sesudahnya.
+1279|Berani dan teguh
+1280|Keberanian dan kemauan yang kuat
+1281|Berhasil setelah awal yang berat, dengan usaha sendiri
+1282|Pandai mengatur orang
+1283|Cepat marah dan kata-kata gegabah
+1284|Sulit menerima kritik
+1285|merah, merah tua, mawar, dan merah muda
+1286|Saat Anda marah, tunggu sepuluh menit sebelum menjawab.
+1287|Salurkan tenaga Anda ke olahraga, pekerjaan, atau tujuan yang baik.
+1288|Mintalah nasihat jujur dari satu orang, dan cukup dengarkan.
+1289|Penciptaan
+1290|Diri yang mandiri
+1291|Percaya pada pendapat sendiri, dan tetap mendengar orang lain
+1292|Memulai hal baru
+1293|Melepaskan hal yang sudah tidak sesuai lagi
+1294|Menjadikan semuanya tentang diri sendiri
+1295|Memberi nasihat yang tidak diminta
+1296|menemukan hal baru, menganalisis, dan membangun sistem
+1297|Mulailah satu hal yang selama ini hanya Anda bicarakan.
+1298|Mintalah dua pendapat, lalu putuskan sendiri.
+1299|Pengumpulan
+1300|Sang pendamai
+1301|Bijaksana, dan ingin menyenangkan orang
+1302|Bergaul dengan segala macam orang
+1303|Teliti pada hal-hal kecil
+1304|Membuat janji yang tidak ditepati
+1305|Menjadi ceroboh atau ketus saat kesal
+1306|diplomasi, politik, dan mempersatukan orang
+1307|Bantu dua orang untuk saling memahami.
+1308|Berjanjilah lebih sedikit, dan tepati setiap janji.
+1309|Ekspresif dan suka bergaul
+1310|Teman yang menyenangkan
+1311|Selera dalam pakaian, seni, dan lingkungan sekitar
+1312|Ambisi dan inspirasi
+1313|Melompat dari satu hal ke hal lain
+1314|Terlalu suka mengkritik, juga terhadap diri sendiri
+1315|seni, desain, gaya, dan ulasan
+1316|Buat sesuatu setiap minggu: menulis, menggambar, menyanyi, atau memasak.
+1317|Selesaikan satu kursus sebelum memulai berikutnya.
+1318|Pekerjaan praktis
+1319|Mantap dan dapat diandalkan
+1320|Jujur, teliti, dan dapat diandalkan
+1321|Bekerja keras dengan sabar
+1322|Mempelajari hal yang berguna
+1323|Merasa dimanfaatkan, atau selalu tidak puas dengan pekerjaan Anda
+1324|Menolak ide yang tidak bisa langsung Anda buktikan
+1325|pekerjaan teknis, perencanaan, dan pembangunan
+1326|Buat rencana sederhana untuk minggu ini dan ikuti.
+1327|Coba satu ide baru sebelum Anda bilang itu tidak akan berhasil.
+1328|Pengalaman hidup
+1329|Bebas dan ingin tahu
+1330|mengikuti perubahan
+1331|Menyambut hidup dengan tangan terbuka
+1332|Ide baru, perjalanan, dan keragaman
+1333|Menghibur orang lain
+1334|Terlalu banyak melakukan hal yang terasa enak
+1335|Suka menunda-nunda
+1336|penjualan, periklanan, sains, dan mencoba hal baru
+1337|Pelajari atau kunjungi sesuatu yang baru tiap bulan.
+1338|Kerjakan tugas yang Anda hindari lebih dulu di pagi hari.
+1339|Kepedulian
+1340|Penuh perhatian dan bertanggung jawab
+1341|kasih sayang dan pengabdian
+1342|Cinta pada rumah, keluarga, dan teman
+1343|Menyelesaikan apa yang dimulai
+1344|Pengaruh yang menenangkan dan ceria
+1345|Suka khawatir, dan membantu tanpa diminta
+1346|Melupakan diri sendiri
+1347|mengajar, rumah tangga, dan peran merawat
+1348|Tanyakan "Apakah Anda perlu bantuan?" sebelum membantu.
+1349|Sisihkan satu jam sehari hanya untuk diri sendiri.
+1350|Perenungan
+1351|Tenang dan bijak
+1352|Sifat yang tenang dan suka belajar
+1353|Bahagia saat sendiri
+1354|Mendengarkan dengan pikiran terbuka
+1355|Ingin orang lain hidup menurut teori Anda
+1356|Sulit diajak hidup bersama
+1357|menulis, belajar, dan agama
+1358|Sisihkan waktu tenang setiap hari.
+1359|Bagikan satu pemikiran kepada seseorang, dan jangan memperdebatkannya.
+1360|Keberhasilan materi
+1361|Adil dan teratur
+1362|Mengatur dan mengarahkan
+1363|Penilaian yang baik dan watak yang tenang
+1364|Membantu orang lain berhasil bersama Anda
+1365|Memberi perintah, bukan bekerja sama
+1366|Mendahulukan uang daripada orang
+1367|bisnis, manajemen, dan organisasi
+1368|Rapikan uang atau pekerjaan Anda minggu ini.
+1369|Ucapkan terima kasih kepada orang yang bekerja dengan Anda, sebut namanya.
+1370|Kasih untuk semua
+1371|Murah hati dan lapang dada
+1372|kasih untuk semua orang
+1373|Kebaikan kepada segala macam orang
+1374|Kata yang tepat di saat yang tepat
+1375|Kepekaan terhadap seni dan musik
+1376|Dikuasai perasaan yang kuat
+1377|Melukai orang dengan kata-kata tajam
+1378|seni, hiburan, amal, dan profesi yang menolong orang
+1379|Berikan waktu untuk tujuan yang Anda pedulikan.
+1380|Saat Anda kesal, tuliskan dulu sebelum mengatakannya.
+1381|Romanisasi populer APNStar
+1382|Tanpa tanda diakritik; vokal panjang ditulis pendek (आ = a, ई = i, ऊ = u).
+1383|"a" bawaan setelah konsonan ditulis, kecuali di akhir kata.
+1384|Anusvara (ं) dan chandrabindu (ँ) ditulis n; visarga (ः) ditulis h.
+1385|ज्ञ ditulis gy; क्ष ksh; huruf bernukta ज़ z, फ़ f, क़ q, ड़ r, ढ़ rh.
+1386|Schwa di tengah kata (कमला -> Kamla) tidak dihapus otomatis: silakan ubah ejaannya jika perlu.
+1400|Garis hati
+1401|Melintang di bagian atas telapak tangan, di bawah jari-jari.
+1402|Garis kepala
+1403|Melintang di tengah telapak tangan, dari sisi ibu jari.
+1404|Garis kehidupan
+1405|Melengkung mengelilingi pangkal ibu jari. Garis ini tidak menunjukkan berapa lama seseorang akan hidup.
+1406|Garis nasib
+1407|Naik di tengah telapak tangan, menuju jari tengah. Banyak tangan tidak memilikinya.
+1408|Gunung Jupiter
+1409|Di bawah jari telunjuk.
+1410|Gunung Saturn
+1411|Di bawah jari tengah.
+1412|Gunung Sun
+1413|Di bawah jari manis.
+1414|Gunung Mercury
+1415|Di bawah jari kelingking.
+1416|Gunung Venus
+1417|Bagian yang menonjol di pangkal ibu jari.
+1418|Gunung Moon
+1419|Tepi bawah telapak tangan, berseberangan dengan ibu jari.
+1420|Membuka foto Anda…
+1421|File ini tidak bisa dibuka sebagai foto. Silakan coba yang lain.
+1422|Mencari tangan Anda… Pertama kali perlu waktu sedikit lebih lama.
+1423|Pencari tangan tidak bisa dimuat. Silakan periksa koneksi internet Anda dan coba lagi.
+1424|Tidak ada tangan yang ditemukan. Perlihatkan seluruh tangan yang terbuka, telapak menghadap kamera, di cahaya yang baik.
+1425|Tangannya terlalu kecil di foto ini. Silakan lebih dekat.
+1426|Tangannya terlalu miring. Silakan hadapkan telapak tangan rata ke kamera.
+1427|Kanan
+1428|Pilih foto lain
+1429|Pilih foto
+1430|Baca telapak tangan
+1431|Ambil foto telapak tangan Anda. Aplikasi mencari garis-garisnya, mengukur seberapa panjang dan dalam tampaknya, dan memberi tahu apa kata dua buku palmistri kuno tentangnya.
+1432|Buka tangan Anda rata, telapak menghadap kamera.
+1433|Perlihatkan seluruh tangan, dengan pergelangan dan semua jari.
+1434|Berdirilah dekat jendela, dengan cahaya dari samping. Garis yang dalam akan tampak dalam.
+1435|Foto Anda tetap di ponsel ini. Tidak disimpan atau dikirim. Pertama kali, aplikasi memuat pencari tangan sekitar 16 MB, jadi sebaiknya pakai Wi-Fi. Pencari tangan:
+1436|Langkah 2 dari 3
+1437|Periksa garis Anda
+1438|Garis di tangan saya
+1439|Hanya ada satu garis melintang di bagian atas telapak Anda? Letakkan garis 1 dan 2 saling menimpa.
+1440|Ini tampaknya tangan {1}.
+1441|Silakan centang setidaknya satu garis.
+1442|Tampilkan maknanya
+1443|Pakai foto lain
+1444|Ini garis yang bisa dilihat aplikasi. Geser titik-titiknya sampai tiap warna berada di garis asli Anda, dari awal sampai ujungnya. Panjang dan kedalaman diukur di sana.
+1445|Aplikasi tidak bisa melihat garis Anda dengan jelas. Coba foto yang lebih terang, atau centang sebuah garis lalu letakkan sendiri.
+1446|Ini mungkin punggung tangan. Jika ya, silakan foto sisi telapaknya.
+1447|Ditemukan di foto Anda
+1448|Tidak jelas di sini. Banyak tangan tidak memilikinya
+1449|Tidak jelas di foto ini. Centang untuk meletakkannya sendiri
+1450|kira-kira sama sepanjang garis
+1451|lebih dalam di awal, lebih samar di ujung
+1452|lebih samar di awal, lebih dalam di ujung
+1453|dalam di beberapa tempat, samar di tempat lain
+1454|Di tangan Anda
+1455|Panjang
+1456|Mencakup {1}% {2}.
+1457|Kedalaman
+1458|Panjang: {1}%
+1459|Kedalaman: {1}% lebih gelap daripada kulit
+1460|Anda yang memilih ini.
+1461|Di foto, garis ini {1}% lebih gelap daripada kulit di sampingnya.
+1462|Dari jari sampai tepi telapak
+1463|Dari awal sampai ujung
+1464|Sebagian tidak bisa dilihat di foto ini.
+1465|· milik Anda
+1466|Bagaimana makna berubah menurut kedalaman dan panjang
+1467|Terlihat berbeda di tangan asli Anda? Ubah kedalamannya:
+1468|kedalaman sedang
+1469|panjang sedang
+1470|Apa kata buku-buku kuno
+1471|Garis Anda yang paling kuat adalah {1}.
+1472|Buku itu membacanya begini: {1}.
+1473|Garis-garis Anda kira-kira sama kuat.
+1474|Buku itu membaca ini sebagai keseimbangan yang baik.
+1475|Baca juga tangan {1} Anda, dan aplikasi akan membandingkan keduanya. Tutup atau muat ulang halaman sebelum membaca orang lain.
+1476|Kedua tangan Anda
+1477|Kiri: bawaan lahir Anda. Kanan: apa yang Anda jadikan darinya.
+1478|Ini hanya benar jika kedua tangan milik orang yang sama. Dua foto bisa punya cahaya berbeda. Jika sebuah kedalaman tampak salah, ubah di atas dan di tangan satunya.
+1479|Langkah 3 dari 3
+1480|Telapak tangan Anda
+1481|Geser garisnya
+1482|Baca tangan lain
+1483|Foto tidak bisa mengukur kedalaman yang sebenarnya. "Kedalaman" di sini berarti seberapa gelap dan sempit garis itu tampak, jadi berubah menurut cahaya. Jika sebuah garis lebih panjang atau lebih pendek di tangan Anda, ketuk "Geser garisnya" lalu geser ujung-ujungnya.
+1484|Maknanya berasal dari {1}. "Yang bisa Anda lakukan" tidak: itu hanya akal sehat biasa, ditulis untuk APNStar. Membaca telapak tangan adalah sebuah kepercayaan. Belum ada yang membuktikan bahwa garis tangan menunjukkan watak atau masa depan Anda, jadi mohon jangan memutuskan soal kesehatan, uang, atau pernikahan darinya. Apa yang dikatakan buku tentang penyakit dan panjang umur tidak dimasukkan.
+1485|Ini tangan kiri Anda. Menurut buku-buku, tangan ini menunjukkan bawaan lahir Anda. Tangan kanan menunjukkan apa yang telah Anda jadikan darinya.
+1486|Ini tangan kanan Anda. Menurut buku-buku, tangan ini menunjukkan apa yang telah Anda jadikan dari diri Anda. Tangan kiri menunjukkan bawaan lahir Anda.
+1487|Cahaya di foto ini datar, jadi semua garis tampak samar. Agar kedalaman terbaca lebih baik, ambil foto dekat jendela, dengan cahaya dari samping.
+1488|Tidak dibaca: {1}.{2}
+1489|Banyak tangan tidak punya garis nasib yang jelas. Itu normal.
+1490|Simpan bacaan ini bersama data {1}, agar terlihat di Kalender. Hanya kata-kata ini yang disimpan, di perangkat ini. Foto Anda tidak.
+1491|Simpan bacaan saya
+1492|Tersimpan. Anda akan melihatnya di Kalender.
+1493|Telapak tangan Anda, dari foto Anda
+1494|Pelajari garisnya
+1495|Nama-nama garis dan gunung. Ketuk satu untuk menemukannya di tangan.
+1496|Tangan kanan, telapak menghadap Anda.
+1497|Empat garis utama
+1498|Gunung-gunung
+1499|Samar
+1500|Sedang
+1501|Dalam
+1502|Lebar dan samar
+1503|Pendek
+1504|Panjang
+1505|Anda mencintai dengan mantap dan setia. Anda tidak memamerkannya, jadi orang mungkin mengira Anda dingin padahal tidak.
+1506|Katakan kepada orang yang Anda sayangi bahwa Anda menyayangi mereka. Jangan biarkan mereka menebak.
+1507|Perasaan Anda seimbang: diperhitungkan, tetapi tidak menguasai.
+1508|Sisihkan waktu tiap minggu untuk orang yang berarti bagi Anda.
+1509|Anda berhati-hati dengan perasaan dan menjaga sedikit jarak.
+1510|Lakukan satu hal baik kecil hari ini tanpa diminta.
+1511|Anda perasa dan senang diperlihatkan kasih sayang. Perasaan Anda bisa cepat berubah.
+1512|Tunggu beberapa hari sebelum bertindak menurut perasaan yang tiba-tiba.
+1513|Anda punya pengendalian diri yang baik, ingatan yang baik, dan tujuan yang teguh. Anda memikirkan pilihan sebelum mengambilnya.
+1514|Beri diri Anda batas waktu untuk keputusan besar, agar berpikir tidak berubah menjadi menunggu.
+1515|Pemikiran Anda seimbang dengan bagian diri Anda yang lain.
+1516|Kerjakan tugas tersulit lebih dulu, saat pikiran masih segar.
+1517|Anda mungkin cepat dan cerdik, tetapi berkonsentrasi lama membuat Anda lelah.
+1518|Bekerjalah 25 menit, lalu istirahat 5 menit.
+1519|Lebih sulit bagi Anda untuk bertahan pada satu pokok bahasan, dan Anda bisa berubah pikiran.
+1520|Selesaikan satu hal sebelum memulai berikutnya. Letakkan ponsel di ruangan lain.
+1521|Anda punya banyak tenaga dan percaya pada diri sendiri. Anda bisa menepis kekhawatiran dan tetap tenang saat orang lain heboh.
+1522|Gunakan ketenangan Anda: jadilah orang yang membantu saat keadaan sibuk.
+1523|Tenaga Anda seimbang dengan bagian diri Anda yang lain.
+1524|Jaga jam tidur dan makan yang teratur.
+1525|Anda lebih mengandalkan kemauan daripada otot, dan Anda bisa terus maju saat keadaan sulit.
+1526|Rencanakan istirahat sebelum Anda membutuhkannya.
+1527|Kekuatan Anda lebih ada pada tubuh daripada pada kemauan.
+1528|Lakukan sesuatu bersama teman. Lebih mudah bertahan jika bersama.
+1529|Anda punya sifat yang sangat baik untuk berhasil, jika dipakai dengan baik.
+1530|Pilih satu kekuatan dan pakai untuk sesuatu yang penting bulan ini.
+1531|Jelas, tetapi tidak tebal: begini buku itu paling menyukai garis ini.
+1532|Buat rencana Anda tetap sederhana dan lihat sebulan sekali.
+1533|Banyak hal mendukung Anda, tetapi Anda harus berusaha lebih keras untuk sampai ke sana.
+1534|Langkah kecil setiap hari lebih berhasil daripada satu dorongan besar.
+1535|Hal-hal tidak datang dengan sendirinya. Anda harus terus berusaha.
+1536|Mintalah bantuan sejak awal. Anda tidak harus melakukannya sendirian.
+1537|Sisi lembut dari cinta kurang tampak pada diri Anda.
+1538|Ceritakan perasaan Anda kepada satu orang. Satu kalimat saja cukup.
+1539|Anda punya cukup perasaan, tetapi ia tidak menguasai setiap pilihan.
+1540|Saat hati dan kepala tidak sepakat, dengarkan keduanya sebelum memilih.
+1541|Perasaan menuntun Anda dalam segala hal. Anda sangat mencintai, dan bisa cemburu.
+1542|Jika merasa cemburu, ajukan dulu pertanyaan dengan tenang.
+1543|Anda praktis dan memikirkan apa yang ada di depan Anda.
+1544|Sebulan sekali, tuliskan di mana Anda ingin berada dalam setahun.
+1545|Anda punya daya pikir yang baik dan normal.
+1546|Pelajari satu hal baru tiap bulan agar tetap tajam.
+1547|Anda punya daya pikir yang besar.
+1548|Pilih satu atau dua pokok bahasan dan dalami.
+1549|Jalannya lebih mudah untuk satu bagian hidup Anda. Selebihnya Anda bangun dengan usaha sendiri.
+1550|Menabunglah sedikit saat keadaan baik.
+1551|Anda mendapat bantuan dari kesempatan baik untuk sebagian besar jalan.
+1552|Saat kesempatan baik datang, katakan ya dan bersiaplah dengan baik.
+1553|Kondisi baik menyertai Anda sepanjang jalan.
+1554|Bagikan keberuntungan Anda. Bantu orang yang baru memulai.
+1555|Buku-buku kuno mengaitkan panjang garis ini dengan panjang umur. Belum ada yang membuktikan itu benar, jadi APNStar tidak membacanya.
+1556|Dalam di awal lalu lebih samar kemudian adalah bentuk kebanyakan garis hati. Seiring tahun, Anda makin senang diperlihatkan kasih sayang.
+1557|Garis ini makin dalam ke arah ujung: perasaan Anda makin mantap.
+1558|Garis ini dalam di beberapa tempat dan samar di tempat lain: perasaan Anda naik turun.
+1559|Garis ini mulai dalam lalu makin samar: pemikiran paling tajam Anda muncul di awal sesuatu.
+1560|Garis ini makin dalam ke arah ujung: pikiran Anda makin kuat seiring berjalan.
+1561|Garis ini dalam di beberapa tempat dan samar di tempat lain: Anda berkonsentrasi dalam dorongan kuat, tidak sepanjang waktu.
+1562|Garis ini makin samar ke arah ujung. Kebanyakan garis kehidupan begitu, jadi ini normal.
+1563|Garis ini makin dalam ke arah ujung: tenaga Anda bertambah.
+1564|Garis ini dalam di beberapa tempat dan samar di tempat lain: tenaga Anda datang dan pergi.
+1565|Garis ini mulai dalam lalu makin samar: awalnya lebih mudah, dan kemudian Anda lebih banyak berbuat dengan usaha sendiri.
+1566|Garis ini makin dalam ke arah ujung: keadaan membaik seiring Anda berjalan.
+1567|Garis ini dalam di beberapa tempat dan samar di tempat lain: masa baik datang dan pergi, jadi simpanlah sesuatu dari masa yang baik.
+1568|Panjang dan dalam sekaligus: daya pikir besar, dan mantap serta kuat.
+1569|Panjang tetapi samar: Anda cerdas, tetapi jangan membebani diri berlebihan.
+1570|Panjang tetapi lebar dan samar: Anda cerdas, tetapi kurang gigih mendorong ide Anda.
+1571|Pendek dan samar: Anda mungkin terlalu mudah mengikuti orang lain.
+1572|cinta dan perasaan adalah hal yang paling kuat disampaikan tangan Anda
+1573|pemikiran adalah hal yang paling kuat disampaikan tangan Anda
+1574|tenaga adalah hal yang paling kuat disampaikan tangan Anda
+1575|pekerjaan dan jalan hidup adalah hal yang paling kuat disampaikan tangan Anda
+1576|dari lebar telapak tangan Anda
+1577|dari jarak ke pergelangan tangan Anda
+1578|dari tinggi telapak tangan Anda
+1579|Total dalam cinta
+1580|Garis ini mencapai tepi telapak, di bawah jari telunjuk.
+1581|Anda sangat meninggikan orang yang Anda cintai, dan mungkin tidak melihat kekurangannya.
+1582|Mintalah pandangan jujur dari teman baik saat Anda jatuh cinta.
+1583|Setia, dengan cita-cita tinggi
+1584|Garis ini berakhir di bawah jari telunjuk.
+1585|Anda teguh dan setia dalam cinta, dan cita-cita Anda tinggi.
+1586|Beri tahu orang itu apa yang Anda harapkan. Ia tidak bisa menebaknya.
+1587|Tenang tetapi dalam
+1588|Garis ini berakhir di antara jari telunjuk dan jari tengah.
+1589|Cinta Anda tenang tetapi dalam. Anda menunjukkannya lewat apa yang Anda lakukan dan korbankan untuk orang lain.
+1590|Ucapkan juga dengan kata-kata, sesekali.
+1591|Menahan diri dalam cinta
+1592|Garis ini berakhir di bawah jari tengah.
+1593|Anda menahan diri dalam cinta, dan mungkin memikirkan kebutuhan sendiri lebih dulu.
+1594|Tanyakan kepada orang terdekat apa yang ia butuhkan minggu ini.
+1595|Perasaan yang tenang
+1596|Garis ini pendek dan berakhir sebelum jari tengah.
+1597|Anda tidak banyak menunjukkan perasaan.
+1598|Hati dan kepala menyatu
+1599|Garis hati dan garis kepala adalah garis yang sama.
+1600|Anda bersungguh-sungguh dan berkemauan keras, dan mencurahkan seluruh diri pada satu hal setiap kalinya.
+1601|Rencanakan jeda, dan biarkan orang lain ikut berpendapat.
+1602|Garis hati dan garis kepala berjalan berdekatan.
+1603|Perasaan dan pikiran mudah berbaur, dan pandangan Anda teguh.
+1604|Sebelum pilihan besar, tulis alasannya di kertas.
+1605|Ada jarak yang rata antara garis hati dan garis kepala.
+1606|Penilaian Anda seimbang.
+1607|Percayai penilaian Anda, dan bantu teman yang tidak bisa memutuskan.
+1608|Ada jarak yang lebar antara garis hati dan garis kepala.
+1609|Anda berpikiran terbuka, tetapi bisa terlalu longgar dalam memutuskan.
+1610|Beri tiap keputusan batas tanggal, dan patuhi.
+1611|Praktis dan teguh
+1612|Garis ini melintang hampir lurus.
+1613|Anda praktis, dan bertekad melakukan apa yang Anda rencanakan.
+1614|Sisakan ruang untuk satu ide yang menyenangkan tiap minggu.
+1615|Imajinasi yang terkendali
+1616|Garis ini menurun dengan landai.
+1617|Anda punya imajinasi yang baik dan mengendalikannya.
+1618|Mulailah hal kreatif yang terus Anda tunda.
+1619|Imajinasi yang kaya
+1620|Garis ini menurun dengan tajam.
+1621|Imajinasi Anda kuat, dan Anda mungkin bekerja menurut suasana hati.
+1622|Kerjakan yang berat di hari yang baik. Simpan daftar pendek dan mudah untuk hari lainnya.
+1623|Garis ini mulai menyatu dengan garis kehidupan.
+1624|Anda peka dan hati-hati, dan mungkin kurang menghargai bakat Anda.
+1625|Tuliskan tiga hal yang Anda lakukan dengan baik. Baca sebelum memulai sesuatu yang baru.
+1626|Garis ini mulai agak terpisah dari garis kehidupan.
+1627|Anda berpikir sendiri dan cepat menilai. Anda paling baik bila punya tujuan yang jelas.
+1628|Tulis tujuan Anda tahun ini dalam satu kalimat.
+1629|Garis ini mulai jauh dari garis kehidupan.
+1630|Anda cepat bertindak, dan sama cepatnya mengubah rencana.
+1631|Tidurlah semalam sebelum mengatakan ya pada hal besar.
+1632|Garis ini mulai tinggi, dekat jari telunjuk.
+1633|Anda punya pengendalian diri dan ingin maju.
+1634|Pilih satu tujuan dan beri satu jam tetap setiap hari.
+1635|Garis ini mulai rendah, dekat ibu jari.
+1636|Amarah Anda bisa lebih cepat naik daripada yang Anda inginkan.
+1637|Hitung sampai sepuluh, atau jalan kaki sebentar, sebelum menjawab.
+1638|Hangat dan lincah
+1639|Garis ini melengkung lebar ke arah tengah telapak.
+1640|Anda punya sifat hangat dan tenaga yang kuat.
+1641|Gunakan tenaga Anda: gerakkan badan dan temui orang.
+1642|Berhasil lewat usaha sendiri
+1643|Garis ini mulai di garis kehidupan.
+1644|Awal Anda mungkin terbatas, dan usaha sendiri membawa keberhasilan.
+1645|Pelajari satu keterampilan yang membantu Anda berdiri di atas kaki sendiri.
+1646|Hidup dengan banyak perubahan
+1647|Garis ini mulai di sisi telapak, di seberang ibu jari.
+1648|Jalan Anda punya banyak perubahan, dan orang lain berperan besar di dalamnya.
+1649|Tetaplah berhubungan dengan orang yang pernah membantu Anda.
+1650|Garis ini mulai di tengah telapak.
+1651|Awalnya mungkin berat. Setelah itu, Anda membuat jalan sendiri.
+1652|Jangan bandingkan awal Anda dengan awal orang lain.
+1653|Berhasil lewat ide
+1654|Garis ini mulai di garis kepala.
+1655|Keberhasilan datang belakangan, lewat pemikiran Anda sendiri.
+1656|Teruslah belajar. Belum terlambat.
+1657|Jalan yang jelas
+1658|Garis ini naik dari pergelangan tangan.
+1659|Jalan hidup yang kuat dan lurus.
+1660|Tetapkan tujuan yang jelas, agar jalan itu menuju tempat yang Anda sukai.
+1661|Karena tempat berakhirnya
+1662|Karena jarak di bawahnya
+1663|Karena kemiringannya
+1664|Karena tempat mulainya
+1665|Karena lengkungannya
+1666|Tenaga Anda
+1667|Garis ini melengkung mengelilingi pangkal ibu jari.
+1668|Garis ini melambangkan tenaga dan cinta pada kehidupan. Ia tidak menunjukkan berapa lama Anda akan hidup.
+1669|Tidur, makan, dan jalan kaki setiap hari lebih berguna bagi tenaga Anda daripada garis apa pun.
+1670|Apa yang dilambangkan garis ini
+1674|Panjang dan kedalaman sekaligus
+1675|Lebih kuat di kanan: Anda membangunnya sendiri.
+1676|Lebih kuat di kiri: bakatnya ada, dan Anda bisa lebih memakainya.
+1677|Kira-kira sama di keduanya: Anda memakai bawaan lahir Anda.
+1700|Waktu pada hari ini
+1701|{1}; lalu {2}
+1702|bintang
+1703|angka
+1704|{1} melawan
+1705|{1} tanggal
+1706|{1} hari
+1707|tidak ada
+1708|perkiraan
+1709|{1} dari Moon Anda
+1710|{1} dari tanda terbit Anda
+1711|Periode {1}, bagian {2}
+1712|Dari tanda terbit
+1713|Dari Moon
+1714|Dari Venus
+1715|Horoskop siapa
+1716|Waktu dan Panchang lengkap
+1717|mis. Wawancara kerja
+1718|Lainnya di APNStar
+1719|Isi dari orang tersimpan
+1720|Pilih file cadangan
+1721|Gambar telapak tangan kanan dengan empat garis bernomor 1 sampai 4 dan enam gunung berhuruf A sampai F
+1722|Nama tempat dan posisi: disingkat dari
+1723|Sisi kuat, sisi berat, tanggal, dan warna berasal dari
+1724|Sisi kuat, sisi berat, dan pekerjaan berasal dari
+1725|"Yang bisa Anda lakukan" tidak: itu hanya akal sehat biasa, ditulis untuk APNStar.
+1726|Angka adalah kepercayaan, bukan fakta.
+1727|Mohon jangan memutuskan soal uang, kesehatan, pekerjaan, atau pernikahan darinya.
+1728|Bagian buku tentang {1} dan ganti nama tidak dimasukkan.
+1729|Belum ada ahli numerologi yang memeriksa halaman ini.
+1730|pekerjaan
+1731|cinta
+1732|keluarga
+1733|suasana hati
+1734|Pasangan
+1735|Pindah ke {1} Anda pada {2}
+1760|Untuk angka lahir {1}, buku itu menyarankan memakai tanggal lain untuk rencana penting.
+1761|Buku itu tidak mengatakan hal khusus tentangnya untuk angka lahir {1}.
+1762|Kuartal tepatnya tidak pasti, jadi keempat bunyi ditampilkan.
+1763|Bulan baru pukul {1}
+1764|Purnama pukul {1}
+1765|Periode {1}, {2}
+1800|kiri
+1801|kanan
+1802|{1} orang
+1803|{1} orang
+1804|{1} entri kalender
+1805|{1} entri kalender
+1806|{1} hari
+1807|Tidak bisa dibaca dan tidak dimasukkan: {1}.
+1808|ke-1
+1809|ke-2
+1810|ke-3
+1811|ke-4
+1812|ke-5
+1813|ke-6
+1814|ke-7
+1815|ke-8
+1816|ke-9
+1817|ke-10
+1818|ke-11
+1819|ke-12
+1820|Tidak
+1821|Tahun {1}
+1822|Pilih…
+1823|Kalender {1}
+1824|Untuk {1}
+1825|Buka Kundli {1}
+1826|Ubah {1}
+1827|Hapus {1}
+1828|Tanggal {1}
+1829|Total {1}
+1830|Tampilkan horoskop
+1831|Tampilkan horoskop saya
+1832|Waktu lahir Anda tidak tepat, jadi tanggal-tanggal ini bisa bergeser sekitar 1 hari.
+1833|Waktu lahir Anda tidak tepat, jadi tanggal-tanggal ini bisa bergeser sekitar {1} hari.
+1834|Karena kedalamannya sedang
+1835|Karena panjangnya sedang
+1836|Karena garisnya {1}
+1837|persatuan
+1838|pelayanan
+1839|Ekspresi diri
+1840|kedamaian
